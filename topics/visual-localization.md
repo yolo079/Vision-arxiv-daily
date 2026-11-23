@@ -1,6 +1,6 @@
 # Visual Localization
 
-> Updated on 2026.11.21
+> Updated on 2026.11.23
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -196,7 +196,7 @@
 |2026-03-04|SSR: A Generic Framework for Text-Aided Map Compression for Localization|Mohammad Omama et.al.|[2603.04272](https://arxiv.org/abs/2603.04272)|null|
 |2026-03-04|Long-Term Visual Localization in Dynamic Benthic Environments: A Dataset, Footprint-Based Ground Truth, and Visual Place Recognition Benchmark|Martin Kvisvik Larsen et.al.|[2603.04056](https://arxiv.org/abs/2603.04056)|null|
 |2026-02-26|VGG-T $^3$ : Offline Feed-Forward 3D Reconstruction at Scale|Sven Elflein et.al.|[2602.23361](https://arxiv.org/abs/2602.23361)|null|
-|2026-02-26|WISER: Wider Search, Deeper Thinking, and Adaptive Fusion for Training-Free Zero-Shot Composed Image Retrieval|Tianyue Wang et.al.|[2602.23029](https://arxiv.org/abs/2602.23029)|null|
+|2026-02-26|WISER: Wider Search, Deeper Thinking, and Adaptive Fusion for Training-Free Zero-Shot Composed Image Retrieval|Tianyue Wang et.al.|[2602.23029](https://arxiv.org/abs/2602.23029)|**[link](https://github.com/Physicsmile/WISER)**|
 |2026-02-26|Autoregressive Visual Decoding from EEG Signals|Sicheng Dai et.al.|[2602.22555](https://arxiv.org/abs/2602.22555)|null|
 |2026-02-26|Pix2Key: Controllable Open-Vocabulary Retrieval with Semantic Decomposition and Self-Supervised Visual Dictionary Learning|Guoyizhe Wei et.al.|[2602.22510](https://arxiv.org/abs/2602.22510)|null|
 |2026-02-25|Global-Aware Edge Prioritization for Pose Graph Initialization|Tong Wei et.al.|[2602.21963](https://arxiv.org/abs/2602.21963)|null|
@@ -461,7 +461,7 @@
 |2025-06-11|Hierarchical Image Matching for UAV Absolute Visual Localization via Semantic and Structural Constraints|Xiangkai Zhang et.al.|[2506.09748](http://arxiv.org/abs/2506.09748)|null|
 |2025-06-10|Robust Visual Localization via Semantic-Guided Multi-Scale Transformer|Zhongtao Tian et.al.|[2506.08526](http://arxiv.org/abs/2506.08526)|null|
 |2025-06-08|Interpretable and Reliable Detection of AI-Generated Images via Grounded Reasoning in MLLMs|Yikun Ji et.al.|[2506.07045](http://arxiv.org/abs/2506.07045)|null|
-|2025-06-07|Zero Shot Composed Image Retrieval|Santhosh Kakarla et.al.|[2506.06602](http://arxiv.org/abs/2506.06602)|null|
+|2025-06-07|Zero Shot Composed Image Retrieval|Santhosh Kakarla et.al.|[2506.06602](http://arxiv.org/abs/2506.06602)|**[link](https://github.com/miccunifi/SEARLE)**|
 |2025-06-06|GenIR: Generative Visual Feedback for Mental Image Retrieval|Diji Yang et.al.|[2506.06220](http://arxiv.org/abs/2506.06220)|null|
 |2025-06-06|Astra: Toward General-Purpose Mobile Robots via Hierarchical Multimodal Learning|Sheng Chen et.al.|[2506.06205](http://arxiv.org/abs/2506.06205)|null|
 |2025-06-05|HypeVPR: Exploring Hyperbolic Space for Perspective to Equirectangular Visual Place Recognition|Suhan Woo et.al.|[2506.04764](http://arxiv.org/abs/2506.04764)|null|
@@ -478,7 +478,7 @@
 |2025-05-27|ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval|Eric Xing et.al.|[2505.20764](http://arxiv.org/abs/2505.20764)|[link](https://github.com/mvrl/context-cir)|
 |2025-05-26|Visualized Text-to-Image Retrieval|Di Wu et.al.|[2505.20291](http://arxiv.org/abs/2505.20291)|[link](https://github.com/xiaowu0162/visualize-then-retrieve)|
 |2025-05-26|Multimodal Reasoning Agent for Zero-Shot Composed Image Retrieval|Rong-Cheng Tu et.al.|[2505.19952](http://arxiv.org/abs/2505.19952)|null|
-|2025-05-26|Can Visual Encoder Learn to See Arrows?|Naoyuki Terashita et.al.|[2505.19944](http://arxiv.org/abs/2505.19944)|null|
+|2025-05-26|Can Visual Encoder Learn to See Arrows?|Naoyuki Terashita et.al.|[2505.19944](http://arxiv.org/abs/2505.19944)|**[link](https://github.com/hitachi-rd-cv/clip-diagram-finetuning)**|
 |2025-05-22|TAT-VPR: Ternary Adaptive Transformer for Dynamic and Efficient Visual Place Recognition|Oliver Grainge et.al.|[2505.16447](http://arxiv.org/abs/2505.16447)|null|
 |2025-05-21|Highlighting What Matters: Promptable Embeddings for Attribute-Focused Image Retrieval|Siting Li et.al.|[2505.15877](http://arxiv.org/abs/2505.15877)|null|
 |2025-05-21|SCENIR: Visual Semantic Clarity through Unsupervised Scene Graph Retrieval|Nikolaos Chaidos et.al.|[2505.15867](http://arxiv.org/abs/2505.15867)|[link](https://github.com/nickhaidos/scenir-icml2025)|

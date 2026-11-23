@@ -1,19 +1,19 @@
 # World Model
 
-> Updated on 2026.11.21
+> Updated on 2026.11.23
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-19**|**ScaleWorld: High-Resolution World Generation through Shared Prediction and Refinement**|Yansong Qu et.al.|[2611.26615](https://arxiv.org/abs/2611.26615)|null|
-|**2026-11-19**|**Plan4D: Generative Plannable 4D Worlds**|Hangwei Zhang et.al.|[2611.26516](https://arxiv.org/abs/2611.26516)|null|
-|**2026-11-19**|**Monte Carlo Pass Search for Setpieces**|Andrew Kang et.al.|[2611.26464](https://arxiv.org/abs/2611.26464)|null|
-|**2026-11-19**|**FEA solver integration of a composite World Model with a Spiking Neural Network memory Block for computationally efficient modelling of defects and variabilities**|Bassam El Said et.al.|[2611.26419](https://arxiv.org/abs/2611.26419)|null|
-|**2026-11-19**|**ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step**|Kaiwen Zhang et.al.|[2611.26389](https://arxiv.org/abs/2611.26389)|null|
-|**2026-11-19**|**World Models Favor Learned Priors over Visual Evidence**|Han Xiao et.al.|[2611.26366](https://arxiv.org/abs/2611.26366)|null|
-|**2026-11-19**|**SpecWM: Turning Verification into Refinement for Streaming World Models**|Jiaming Li et.al.|[2611.26211](https://arxiv.org/abs/2611.26211)|null|
-|**2026-11-19**|**Can World Models Predict Rice Growth? Toward Agricultural World Models**|Wenkai Ji et.al.|[2611.26145](https://arxiv.org/abs/2611.26145)|null|
-|**2026-11-19**|**Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models**|John Won et.al.|[2611.25980](https://arxiv.org/abs/2611.25980)|null|
-|**2026-11-19**|**Point Dynamics as Proxy for Robotic World Models**|Dong An et.al.|[2611.25946](https://arxiv.org/abs/2611.25946)|null|
+|2026-11-19|ScaleWorld: High-Resolution World Generation through Shared Prediction and Refinement|Yansong Qu et.al.|[2611.26615](https://arxiv.org/abs/2611.26615)|null|
+|2026-11-19|Plan4D: Generative Plannable 4D Worlds|Hangwei Zhang et.al.|[2611.26516](https://arxiv.org/abs/2611.26516)|null|
+|2026-11-19|Monte Carlo Pass Search for Setpieces|Andrew Kang et.al.|[2611.26464](https://arxiv.org/abs/2611.26464)|null|
+|2026-11-19|FEA solver integration of a composite World Model with a Spiking Neural Network memory Block for computationally efficient modelling of defects and variabilities|Bassam El Said et.al.|[2611.26419](https://arxiv.org/abs/2611.26419)|null|
+|2026-11-19|ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step|Kaiwen Zhang et.al.|[2611.26389](https://arxiv.org/abs/2611.26389)|null|
+|2026-11-19|World Models Favor Learned Priors over Visual Evidence|Han Xiao et.al.|[2611.26366](https://arxiv.org/abs/2611.26366)|null|
+|2026-11-19|SpecWM: Turning Verification into Refinement for Streaming World Models|Jiaming Li et.al.|[2611.26211](https://arxiv.org/abs/2611.26211)|null|
+|2026-11-19|Can World Models Predict Rice Growth? Toward Agricultural World Models|Wenkai Ji et.al.|[2611.26145](https://arxiv.org/abs/2611.26145)|null|
+|2026-11-19|Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models|John Won et.al.|[2611.25980](https://arxiv.org/abs/2611.25980)|null|
+|2026-11-19|Point Dynamics as Proxy for Robotic World Models|Dong An et.al.|[2611.25946](https://arxiv.org/abs/2611.25946)|null|
 |2026-11-13|When to Trust Simulated Patient Responses:Support-Gated World Models for Vasopressor Decision Support|Yifan Jin et.al.|[2611.18458](https://arxiv.org/abs/2611.18458)|null|
 |2026-11-13|WeatherDreamer: Learning a World Model from Multimodal Earth Observations|Kate Duffy et.al.|[2611.18393](https://arxiv.org/abs/2611.18393)|null|
 |2026-11-13|Toward Universal Translatability: On the Statistical Ontology of Generative AI|Katia Schwerzmann et.al.|[2611.17963](https://arxiv.org/abs/2611.17963)|null|
@@ -146,9 +146,9 @@
 |2026-07-30|World Action Planner: Generalizable Decision-Making with Action-Conditioned World Models|Xiangcheng Zhang et.al.|[2607.27599](https://arxiv.org/abs/2607.27599)|null|
 |2026-07-20|FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications|Krish Agarwal et.al.|[2607.18171](https://arxiv.org/abs/2607.18171)|null|
 |2026-07-20|SAGE: Subgoal-Conditioned Action Generation for Latent World Model Planning|Letian Cheng et.al.|[2607.17973](https://arxiv.org/abs/2607.17973)|null|
-|2026-07-20|Mobile Network Control with a World Model|Maxime Bouton et.al.|[2607.17747](https://arxiv.org/abs/2607.17747)|**[link](https://github.com/jettbrains/-L-)**|
+|2026-07-20|Mobile Network Control with a World Model|Maxime Bouton et.al.|[2607.17747](https://arxiv.org/abs/2607.17747)|[link](https://github.com/jettbrains/-L-)|
 |2026-07-20|Planning with Transformers: Chain of Computation and Structured Context Windows|Ehsan Futuhi et.al.|[2607.17710](https://arxiv.org/abs/2607.17710)|null|
-|2026-07-20|ShotPlan: Cinematic Video Generation with Learnable Planning Token|Su Guo et.al.|[2607.17675](https://arxiv.org/abs/2607.17675)|**[link](https://github.com/Pensioner-11/ShotPlan)**|
+|2026-07-20|ShotPlan: Cinematic Video Generation with Learnable Planning Token|Su Guo et.al.|[2607.17675](https://arxiv.org/abs/2607.17675)|[link](https://github.com/Pensioner-11/ShotPlan)|
 |2026-07-20|Attention from Above: A Multimodal Model for Drone-Based Object Localization|Hyun-Ki Jung et.al.|[2607.17669](https://arxiv.org/abs/2607.17669)|null|
 |2026-07-20|Reinforcement Learning: From Algorithms To Foundation Models|Zihan Ding et.al.|[2607.17560](https://arxiv.org/abs/2607.17560)|null|
 |2026-07-20|Thinking in Video: Can Video Generators Really Reason About the Real World?|Yongheng Zhang et.al.|[2607.17523](https://arxiv.org/abs/2607.17523)|null|
@@ -271,7 +271,7 @@
 |2026-05-07|Render, Don't Decode: Weight-Space World Models with Latent Structural Disentanglement|Roussel Desmond Nzoyem et.al.|[2605.06298](https://arxiv.org/abs/2605.06298)|null|
 |2026-05-07|EA-WM: Event-Aware Generative World Model with Structured Kinematic-to-Visual Action Fields|Zhaoyang Yang et.al.|[2605.06192](https://arxiv.org/abs/2605.06192)|null|
 |2026-05-07|Causal Reinforcement Learning for Complex Card Games: A Magic The Gathering Benchmark|Cristiano da Costa Cunha et.al.|[2605.06066](https://arxiv.org/abs/2605.06066)|null|
-|2026-05-07|HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning|Haoyun Tang et.al.|[2605.05951](https://arxiv.org/abs/2605.05951)|null|
+|2026-05-07|HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning|Haoyun Tang et.al.|[2605.05951](https://arxiv.org/abs/2605.05951)|**[link](https://github.com/HaoyunT/HaM_World)**|
 |2026-05-06|LoViF 2026 The First Challenge on Holistic Quality Assessment for 4D World Model (PhyScore)|Wei Luo et.al.|[2605.05187](https://arxiv.org/abs/2605.05187)|null|
 |2026-05-06|Executable World Models for ARC-AGI-3 in the Era of Coding Agents|Sergey Rodionov et.al.|[2605.05138](https://arxiv.org/abs/2605.05138)|null|
 |2026-05-05|Implementing True MPI Sessions and Evaluating MPI Initialization Scalability|Hui Zhou et.al.|[2605.03983](https://arxiv.org/abs/2605.03983)|null|

@@ -1,19 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.11.21
+> Updated on 2026.11.23
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-19**|**Hydrodynamic modeling of liquid metal field emitter deformation under combined RF and DC magnetic fields**|Yuan-Zhi Lim et.al.|[2611.26518](https://arxiv.org/abs/2611.26518)|null|
-|**2026-11-19**|**SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention**|Aoxiang Fan et.al.|[2611.26493](https://arxiv.org/abs/2611.26493)|null|
-|**2026-11-19**|**FirstCross: Convex Single-Photon 3D Reconstruction from Sparse Views**|Chi-Wei Lee et.al.|[2611.26321](https://arxiv.org/abs/2611.26321)|null|
-|**2026-11-19**|**Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU**|Zhenghao Zou et.al.|[2611.26083](https://arxiv.org/abs/2611.26083)|null|
-|**2026-11-19**|**AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction**|Xiaofeng Jin et.al.|[2611.26048](https://arxiv.org/abs/2611.26048)|null|
-|**2026-11-19**|**SCCV-6D: Sparse Canonical Coordinate Voting for Holistic Multi-View RGB-D 6D Pose Estimation in Robotic Bin Picking**|Nico Leuze et.al.|[2611.25819](https://arxiv.org/abs/2611.25819)|null|
-|**2026-11-19**|**Beyond Resemblance: Image Fusion Reimagined**|Hao Zhang et.al.|[2611.25453](https://arxiv.org/abs/2611.25453)|null|
-|**2026-11-18**|**MV-JEPA: Post-Training Video Encoders for Cross-View Understanding**|Yangchen Zhao et.al.|[2611.25172](https://arxiv.org/abs/2611.25172)|null|
-|**2026-11-18**|**Infer3D: Inverse Generative Modeling Enables Robust 3D Reconstruction**|Amani Kiruga et.al.|[2611.25061](https://arxiv.org/abs/2611.25061)|null|
-|**2026-11-18**|**Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning**|Zeting Luo et.al.|[2611.24565](https://arxiv.org/abs/2611.24565)|null|
+|2026-11-19|Hydrodynamic modeling of liquid metal field emitter deformation under combined RF and DC magnetic fields|Yuan-Zhi Lim et.al.|[2611.26518](https://arxiv.org/abs/2611.26518)|null|
+|2026-11-19|SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention|Aoxiang Fan et.al.|[2611.26493](https://arxiv.org/abs/2611.26493)|null|
+|2026-11-19|FirstCross: Convex Single-Photon 3D Reconstruction from Sparse Views|Chi-Wei Lee et.al.|[2611.26321](https://arxiv.org/abs/2611.26321)|null|
+|2026-11-19|Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU|Zhenghao Zou et.al.|[2611.26083](https://arxiv.org/abs/2611.26083)|null|
+|2026-11-19|AGE-Capture: Autonomous, General, and Efficient UAV Capture for High-Fidelity Scene Reconstruction|Xiaofeng Jin et.al.|[2611.26048](https://arxiv.org/abs/2611.26048)|null|
+|2026-11-19|SCCV-6D: Sparse Canonical Coordinate Voting for Holistic Multi-View RGB-D 6D Pose Estimation in Robotic Bin Picking|Nico Leuze et.al.|[2611.25819](https://arxiv.org/abs/2611.25819)|null|
+|2026-11-19|Beyond Resemblance: Image Fusion Reimagined|Hao Zhang et.al.|[2611.25453](https://arxiv.org/abs/2611.25453)|null|
+|2026-11-18|MV-JEPA: Post-Training Video Encoders for Cross-View Understanding|Yangchen Zhao et.al.|[2611.25172](https://arxiv.org/abs/2611.25172)|null|
+|2026-11-18|Infer3D: Inverse Generative Modeling Enables Robust 3D Reconstruction|Amani Kiruga et.al.|[2611.25061](https://arxiv.org/abs/2611.25061)|null|
+|2026-11-18|Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning|Zeting Luo et.al.|[2611.24565](https://arxiv.org/abs/2611.24565)|null|
 |2026-11-05|SM4RT: Cascaded Feed-forward Model for 4D Reconstruction|Pang-Chi Lo et.al.|[2611.08436](https://arxiv.org/abs/2611.08436)|null|
 |2026-11-05|Rotation Is Token-Blind: A Structural Criterion for Post-Training Quantization of Feed-Forward Geometry Transformers|Huanfei He et.al.|[2611.07955](https://arxiv.org/abs/2611.07955)|null|
 |2026-11-05|MV-Sign: Multi-View 3D Motion Integration and Enhanced Text-to-Motion Conditioning for Sign Language Production|Singyu Muk et.al.|[2611.07811](https://arxiv.org/abs/2611.07811)|null|
@@ -174,7 +174,7 @@
 |2026-05-22|LangFlash: Feed-forward 3D Language Gaussian Splatting from Sparse Unposed Images|Yilong Liu et.al.|[2605.23287](https://arxiv.org/abs/2605.23287)|[link](https://github.com/liylo/LangFlash)|
 |2026-05-21|Scene Reconstruction as Mapping Priors for 3D Detection|Yang Fu et.al.|[2605.22997](https://arxiv.org/abs/2605.22997)|null|
 |2026-05-21|Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration|Lily Goli et.al.|[2605.22814](https://arxiv.org/abs/2605.22814)|[link](https://github.com/recuriosity/recuriosity)|
-|2026-05-14|VGGT-Edit: Feed-forward Native 3D Scene Editing with Residual Field Prediction|Kaixin Zhu et.al.|[2605.15186](https://arxiv.org/abs/2605.15186)|null|
+|2026-05-14|VGGT-Edit: Feed-forward Native 3D Scene Editing with Residual Field Prediction|Kaixin Zhu et.al.|[2605.15186](https://arxiv.org/abs/2605.15186)|**[link](https://github.com/Chriszkxxx/VGGT-Edit)**|
 |2026-05-14|Denoising-GS: Gaussian Splatting with Spatial-aware Denoising|Qingyuan Zhou et.al.|[2605.14880](https://arxiv.org/abs/2605.14880)|null|
 |2026-05-14|Atomically resolved intrinsic superconducting gap in (La,Pr)3Ni2O7 films|Xinxin Wang et.al.|[2605.14806](https://arxiv.org/abs/2605.14806)|null|
 |2026-05-14|UMo: Unified Sparse Motion Modeling for Real-Time Co-Speech Avatars|Xiaoyu Zhan et.al.|[2605.14731](https://arxiv.org/abs/2605.14731)|null|
@@ -192,8 +192,8 @@
 |2026-05-07|Ray-Aware Pointer Memory with Adaptive Updates for Streaming 3D Reconstruction|Feifei Li et.al.|[2605.05749](https://arxiv.org/abs/2605.05749)|null|
 |2026-05-07|Sparse-to-Complete: From Sparse Image Captures to Complete 3D Scenes|Yiyang Shen et.al.|[2605.05664](https://arxiv.org/abs/2605.05664)|null|
 |2026-05-06|egenioussBench: A New Dataset for Geospatial Visual Localisation|Phillipp Fanta-Jende et.al.|[2605.05351](https://arxiv.org/abs/2605.05351)|null|
-|2026-05-06|Syn4D: A Multiview Synthetic 4D Dataset|Zeren Jiang et.al.|[2605.05207](https://arxiv.org/abs/2605.05207)|null|
-|2026-05-06|A Bayesian Approach for Task-Specific Next-Best-View Selection with Uncertain Geometry|Jingsen Zhu et.al.|[2605.05095](https://arxiv.org/abs/2605.05095)|null|
+|2026-05-06|Syn4D: A Multiview Synthetic 4D Dataset|Zeren Jiang et.al.|[2605.05207](https://arxiv.org/abs/2605.05207)|**[link](https://github.com/jzr99/Syn4D)**|
+|2026-05-06|A Bayesian Approach for Task-Specific Next-Best-View Selection with Uncertain Geometry|Jingsen Zhu et.al.|[2605.05095](https://arxiv.org/abs/2605.05095)|**[link](https://github.com/jingsenzhu/BayesianNBV)**|
 |2026-05-05|deSEO: Physics-Aware Dataset Creation for High-Resolution Satellite Image Shadow Removal|Lorenzo Beltrame et.al.|[2605.03610](https://arxiv.org/abs/2605.03610)|null|
 |2026-05-05|A simulation- and model-based approach to PI control pairing and tuning for the pyro process in a cement plant|Jan Lorenz Svensen et.al.|[2605.03489](https://arxiv.org/abs/2605.03489)|null|
 |2026-05-05|Quantum Resource Estimation for Minimising Energy Grid Losses|Camille de Valk et.al.|[2605.03467](https://arxiv.org/abs/2605.03467)|null|

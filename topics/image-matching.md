@@ -1,6 +1,6 @@
 # Image Matching
 
-> Updated on 2026.11.21
+> Updated on 2026.11.23
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -31,7 +31,7 @@
 |2026-09-02|GeoStore: Finding Small Storefronts in Large Scenes -- A Fine-Grained POI Localization Benchmark with Global-to-Local Asymmetric Matching|Lu Han et.al.|[2609.02012](https://arxiv.org/abs/2609.02012)|null|
 |2026-09-04|XDG: Accelerated Visual Disambiguation|Gonglin Chen et.al.|[2608.29733](https://arxiv.org/abs/2608.29733)|null|
 |2026-08-27|SSMB: Self-Supervised Local Feature Detection under Motion Blur|Zhenjun Zhao et.al.|[2608.27181](https://arxiv.org/abs/2608.27181)|null|
-|2026-08-24|Misanthrope: A Privacy-Preserving Keypoint Detector|Francesco Vultaggio et.al.|[2608.23012](https://arxiv.org/abs/2608.23012)|null|
+|2026-08-24|Misanthrope: A Privacy-Preserving Keypoint Detector|Francesco Vultaggio et.al.|[2608.23012](https://arxiv.org/abs/2608.23012)|**[link](https://github.com/fratopa/misanthrope)**|
 |2026-08-19|Evaluation of Image Matching Methods for Visual Odometry on UAVs|Gašper Spagnolo et.al.|[2608.18624](https://arxiv.org/abs/2608.18624)|null|
 |2026-08-18|Force-Based Offset Estimation for Keyed Peg-in-Hole Assembly Using Local Gaussian Process Regression|Chandra Yuvesh Aubeeluck et.al.|[2608.17691](https://arxiv.org/abs/2608.17691)|null|
 |2026-08-17|Calibration-Free Vehicle Speed Estimation: A Monocular Keypoint-Template Approach|Gaofeng Su et.al.|[2608.16785](https://arxiv.org/abs/2608.16785)|null|
@@ -48,7 +48,7 @@
 |2026-07-01|GKDT: General Keypoint Detection Transformer|Changsheng Lu et.al.|[2607.00752](https://arxiv.org/abs/2607.00752)|[link](https://github.com/AlanLuSun/General-Keypoint-Detection)|
 |2026-07-01|AnyMatch: Supercharging Universal Multi-Modal Image Matching with Large-Scale Single-View Images|Meng Yang et.al.|[2606.31077](https://arxiv.org/abs/2606.31077)|null|
 |2026-06-29|MF-UAVPose6D: A Model-Free Monocular 6-DoF Pose Estimation Framework for Fixed-Wing UAVs|Juanqin Liu et.al.|[2606.29697](https://arxiv.org/abs/2606.29697)|null|
-|2026-06-26|KM-Speaker: Keypoint-Based Style Control for High-Quality Speech-Driven 3D Facial Animation and Dialogue Localization|Arthur Josi et.al.|[2606.28568](https://arxiv.org/abs/2606.28568)|null|
+|2026-06-26|KM-Speaker: Keypoint-Based Style Control for High-Quality Speech-Driven 3D Facial Animation and Dialogue Localization|Arthur Josi et.al.|[2606.28568](https://arxiv.org/abs/2606.28568)|**[link](https://github.com/ubisoft/ubisoft-laforge-KMSpeaker)**|
 |2026-06-22|ISOPoT: Imaging Sonar Odometry by Point Tracking|Jaša Samec et.al.|[2606.23006](https://arxiv.org/abs/2606.23006)|null|
 |2026-06-22|G-MASt3R-SfM: Graph-based View Pruning and Multi-stage Optimization for Robust SfM|Toshiki Watanabe et.al.|[2606.22856](https://arxiv.org/abs/2606.22856)|null|
 |2026-06-18|Evaluation of Image Matching for Art Skills Assessment|Asaad Alghamdi et.al.|[2606.20199](https://arxiv.org/abs/2606.20199)|null|

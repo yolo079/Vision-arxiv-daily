@@ -1,6 +1,6 @@
 # SLAM
 
-> Updated on 2026.11.21
+> Updated on 2026.11.23
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -80,8 +80,8 @@
 |2026-08-26|AGRO-Nav: Autonomous Graph-based Orchard Navigation|Ho Young Yun et.al.|[2608.25799](https://arxiv.org/abs/2608.25799)|null|
 |2026-08-24|Spotter: Efficient Urban Visual Localization via Geo-Referenced Facade Landmarks in GPS-Degraded Environments|Antoni Valls et.al.|[2608.23290](https://arxiv.org/abs/2608.23290)|null|
 |2026-08-24|Macro-Action Topological Navigation under Noisy Localization using Reinforcement Learning|Simon Hakenes et.al.|[2608.23055](https://arxiv.org/abs/2608.23055)|null|
-|2026-08-24|RoboRacer Arena: Scaling High-Fidelity Autonomous Racing in Isaac Sim|Mihaela-Larisa Clement et.al.|[2608.23040](https://arxiv.org/abs/2608.23040)|null|
-|2026-08-24|Misanthrope: A Privacy-Preserving Keypoint Detector|Francesco Vultaggio et.al.|[2608.23012](https://arxiv.org/abs/2608.23012)|null|
+|2026-08-24|RoboRacer Arena: Scaling High-Fidelity Autonomous Racing in Isaac Sim|Mihaela-Larisa Clement et.al.|[2608.23040](https://arxiv.org/abs/2608.23040)|**[link](https://github.com/larisaclement/roboracer-arena-v1)**|
+|2026-08-24|Misanthrope: A Privacy-Preserving Keypoint Detector|Francesco Vultaggio et.al.|[2608.23012](https://arxiv.org/abs/2608.23012)|**[link](https://github.com/fratopa/misanthrope)**|
 |2026-08-24|AquaFlow: A Monocular Gaussian Splatting SLAM for Underwater Streaming Reconstruction|Yingxiang Xu et.al.|[2608.22906](https://arxiv.org/abs/2608.22906)|null|
 |2026-08-24|SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation|Shibo Zhao et.al.|[2608.22896](https://arxiv.org/abs/2608.22896)|null|
 |2026-08-20|RIPE++: Reinforced Keypoint Learning from Positive Pairs Only|Johannes Künzel et.al.|[2608.19693](https://arxiv.org/abs/2608.19693)|null|
