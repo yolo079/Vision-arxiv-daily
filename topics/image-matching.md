@@ -1,19 +1,19 @@
 # Image Matching
 
-> Updated on 2026.11.26
+> Updated on 2026.11.30
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-24**|**Learning Agent States for Latent Action Modeling**|Shaoan Xie et.al.|[2611.32017](https://arxiv.org/abs/2611.32017)|null|
-|**2026-11-22**|**Separating Action Allocation from Image Matching in Visual Token Routing**|Chenxi Wang et.al.|[2611.29477](https://arxiv.org/abs/2611.29477)|null|
-|**2026-11-20**|**Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval**|Turhan Can Kargin et.al.|[2611.27490](https://arxiv.org/abs/2611.27490)|null|
-|**2026-11-24**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Jinlin Gan et.al.|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
-|**2026-11-19**|**LBW-NPS: A Local Band-Weighted Noise Power Spectrum Loss for Texture-Preserving Low-Dose CT Denoising**|Fatma Elif Yalçındağ et.al.|[2611.25548](https://arxiv.org/abs/2611.25548)|null|
-|**2026-11-15**|**Mock Observations: Morphological Analysis of Galactic Bars in IllustrisTNG Simulations**|Jun-Yu Gong et.al.|[2611.19884](https://arxiv.org/abs/2611.19884)|null|
-|**2026-11-06**|**OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception**|Quanyun Wu et.al.|[2611.10241](https://arxiv.org/abs/2611.10241)|null|
-|**2026-11-06**|**Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation**|Pruthvi Nandan Janga et.al.|[2611.09717](https://arxiv.org/abs/2611.09717)|null|
-|**2026-11-05**|**Federated training performs as well as centralized for 3D Latent Diffusion for Diagnosis-Conditioned Brain MRI Synthesis**|Abhijith Shaji et.al.|[2611.08771](https://arxiv.org/abs/2611.08771)|null|
-|**2026-11-05**|**USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching**|Thanapong Intharah et.al.|[2611.08352](https://arxiv.org/abs/2611.08352)|null|
+|2026-11-24|Learning Agent States for Latent Action Modeling|Shaoan Xie et.al.|[2611.32017](https://arxiv.org/abs/2611.32017)|null|
+|2026-11-22|Separating Action Allocation from Image Matching in Visual Token Routing|Chenxi Wang et.al.|[2611.29477](https://arxiv.org/abs/2611.29477)|null|
+|2026-11-20|Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval|Turhan Can Kargin et.al.|[2611.27490](https://arxiv.org/abs/2611.27490)|null|
+|2026-11-24|HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots|Jinlin Gan et.al.|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
+|2026-11-19|LBW-NPS: A Local Band-Weighted Noise Power Spectrum Loss for Texture-Preserving Low-Dose CT Denoising|Fatma Elif Yalçındağ et.al.|[2611.25548](https://arxiv.org/abs/2611.25548)|null|
+|2026-11-15|Mock Observations: Morphological Analysis of Galactic Bars in IllustrisTNG Simulations|Jun-Yu Gong et.al.|[2611.19884](https://arxiv.org/abs/2611.19884)|null|
+|2026-11-06|OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception|Quanyun Wu et.al.|[2611.10241](https://arxiv.org/abs/2611.10241)|null|
+|2026-11-06|Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation|Pruthvi Nandan Janga et.al.|[2611.09717](https://arxiv.org/abs/2611.09717)|null|
+|2026-11-05|Federated training performs as well as centralized for 3D Latent Diffusion for Diagnosis-Conditioned Brain MRI Synthesis|Abhijith Shaji et.al.|[2611.08771](https://arxiv.org/abs/2611.08771)|null|
+|2026-11-05|USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching|Thanapong Intharah et.al.|[2611.08352](https://arxiv.org/abs/2611.08352)|null|
 |2026-11-05|GEKey: Learning Geodesic Eccentric 3D Keypoints via Self-Supervision|Pierre Onghena et.al.|[2611.07677](https://arxiv.org/abs/2611.07677)|[link](https://github.com/Pierreoo/GEKey)|
 |2026-11-03|Sparse Anchors for Visual Multi-Session Registration in Changing Environments|Yunus Talha Erzurumlu et.al.|[2611.05084](https://arxiv.org/abs/2611.05084)|null|
 |2026-11-03|Manifold Embedding of Deep Image Features for Image Matching via Neural Adjoint Maps|Nafie El Amrani et.al.|[2611.05083](https://arxiv.org/abs/2611.05083)|null|
@@ -37,7 +37,7 @@
 |2026-09-02|GeoStore: Finding Small Storefronts in Large Scenes -- A Fine-Grained POI Localization Benchmark with Global-to-Local Asymmetric Matching|Lu Han et.al.|[2609.02012](https://arxiv.org/abs/2609.02012)|null|
 |2026-09-04|XDG: Accelerated Visual Disambiguation|Gonglin Chen et.al.|[2608.29733](https://arxiv.org/abs/2608.29733)|null|
 |2026-08-27|SSMB: Self-Supervised Local Feature Detection under Motion Blur|Zhenjun Zhao et.al.|[2608.27181](https://arxiv.org/abs/2608.27181)|null|
-|2026-08-24|Misanthrope: A Privacy-Preserving Keypoint Detector|Francesco Vultaggio et.al.|[2608.23012](https://arxiv.org/abs/2608.23012)|**[link](https://github.com/fratopa/misanthrope)**|
+|2026-08-24|Misanthrope: A Privacy-Preserving Keypoint Detector|Francesco Vultaggio et.al.|[2608.23012](https://arxiv.org/abs/2608.23012)|[link](https://github.com/fratopa/misanthrope)|
 |2026-08-19|Evaluation of Image Matching Methods for Visual Odometry on UAVs|Gašper Spagnolo et.al.|[2608.18624](https://arxiv.org/abs/2608.18624)|null|
 |2026-08-18|Force-Based Offset Estimation for Keyed Peg-in-Hole Assembly Using Local Gaussian Process Regression|Chandra Yuvesh Aubeeluck et.al.|[2608.17691](https://arxiv.org/abs/2608.17691)|null|
 |2026-08-17|Calibration-Free Vehicle Speed Estimation: A Monocular Keypoint-Template Approach|Gaofeng Su et.al.|[2608.16785](https://arxiv.org/abs/2608.16785)|null|
@@ -54,7 +54,7 @@
 |2026-07-01|GKDT: General Keypoint Detection Transformer|Changsheng Lu et.al.|[2607.00752](https://arxiv.org/abs/2607.00752)|[link](https://github.com/AlanLuSun/General-Keypoint-Detection)|
 |2026-07-01|AnyMatch: Supercharging Universal Multi-Modal Image Matching with Large-Scale Single-View Images|Meng Yang et.al.|[2606.31077](https://arxiv.org/abs/2606.31077)|null|
 |2026-06-29|MF-UAVPose6D: A Model-Free Monocular 6-DoF Pose Estimation Framework for Fixed-Wing UAVs|Juanqin Liu et.al.|[2606.29697](https://arxiv.org/abs/2606.29697)|null|
-|2026-06-26|KM-Speaker: Keypoint-Based Style Control for High-Quality Speech-Driven 3D Facial Animation and Dialogue Localization|Arthur Josi et.al.|[2606.28568](https://arxiv.org/abs/2606.28568)|**[link](https://github.com/ubisoft/ubisoft-laforge-KMSpeaker)**|
+|2026-06-26|KM-Speaker: Keypoint-Based Style Control for High-Quality Speech-Driven 3D Facial Animation and Dialogue Localization|Arthur Josi et.al.|[2606.28568](https://arxiv.org/abs/2606.28568)|[link](https://github.com/ubisoft/ubisoft-laforge-KMSpeaker)|
 |2026-06-22|ISOPoT: Imaging Sonar Odometry by Point Tracking|Jaša Samec et.al.|[2606.23006](https://arxiv.org/abs/2606.23006)|null|
 |2026-06-22|G-MASt3R-SfM: Graph-based View Pruning and Multi-stage Optimization for Robust SfM|Toshiki Watanabe et.al.|[2606.22856](https://arxiv.org/abs/2606.22856)|null|
 |2026-06-18|Evaluation of Image Matching for Art Skills Assessment|Asaad Alghamdi et.al.|[2606.20199](https://arxiv.org/abs/2606.20199)|null|

@@ -1,19 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.11.26
+> Updated on 2026.11.30
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-25**|**PostMesh: Self-Rewarded Preference Post-Training for Flow-Based Artist Mesh Generation**|Gihyun Kwon et.al.|[2611.34319](https://arxiv.org/abs/2611.34319)|null|
-|**2026-11-25**|**Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies**|Licheng Yang et.al.|[2611.34148](https://arxiv.org/abs/2611.34148)|null|
-|**2026-11-25**|**AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting**|Demin Yu et.al.|[2611.34101](https://arxiv.org/abs/2611.34101)|null|
-|**2026-11-25**|**Understanding Diffusion Acceleration: Methods, Trade-Offs, and Open Questions**|Xiaofeng Mao et.al.|[2611.34056](https://arxiv.org/abs/2611.34056)|null|
-|**2026-11-25**|**Counter-DECEIVR: Counterfactual Explanations for Deepfake Detectors using Detector-Guided Rectified Flow Inversion**|Mariano V. Ntrougkas et.al.|[2611.34032](https://arxiv.org/abs/2611.34032)|null|
-|**2026-11-25**|**RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning**|Jaemin Kim et.al.|[2611.33957](https://arxiv.org/abs/2611.33957)|null|
-|**2026-11-25**|**Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics**|Junda Ying et.al.|[2611.33923](https://arxiv.org/abs/2611.33923)|null|
-|**2026-11-25**|**iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control**|Lisiyu Pan et.al.|[2611.33922](https://arxiv.org/abs/2611.33922)|null|
-|**2026-11-25**|**Event-WAM: Learning to Act with Event-Derived Futures**|Jongseong Bae et.al.|[2611.33917](https://arxiv.org/abs/2611.33917)|null|
-|**2026-11-25**|**X-Matte: VAE-Free Pixel-Space Flow Matching for Single-Step Image Matting**|Zanyi Wang et.al.|[2611.33874](https://arxiv.org/abs/2611.33874)|null|
+|2026-11-25|PostMesh: Self-Rewarded Preference Post-Training for Flow-Based Artist Mesh Generation|Gihyun Kwon et.al.|[2611.34319](https://arxiv.org/abs/2611.34319)|null|
+|2026-11-25|Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies|Licheng Yang et.al.|[2611.34148](https://arxiv.org/abs/2611.34148)|null|
+|2026-11-25|AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting|Demin Yu et.al.|[2611.34101](https://arxiv.org/abs/2611.34101)|null|
+|2026-11-25|Understanding Diffusion Acceleration: Methods, Trade-Offs, and Open Questions|Xiaofeng Mao et.al.|[2611.34056](https://arxiv.org/abs/2611.34056)|null|
+|2026-11-25|Counter-DECEIVR: Counterfactual Explanations for Deepfake Detectors using Detector-Guided Rectified Flow Inversion|Mariano V. Ntrougkas et.al.|[2611.34032](https://arxiv.org/abs/2611.34032)|null|
+|2026-11-25|RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning|Jaemin Kim et.al.|[2611.33957](https://arxiv.org/abs/2611.33957)|null|
+|2026-11-25|Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics|Junda Ying et.al.|[2611.33923](https://arxiv.org/abs/2611.33923)|null|
+|2026-11-25|iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control|Lisiyu Pan et.al.|[2611.33922](https://arxiv.org/abs/2611.33922)|null|
+|2026-11-25|Event-WAM: Learning to Act with Event-Derived Futures|Jongseong Bae et.al.|[2611.33917](https://arxiv.org/abs/2611.33917)|null|
+|2026-11-25|X-Matte: VAE-Free Pixel-Space Flow Matching for Single-Step Image Matting|Zanyi Wang et.al.|[2611.33874](https://arxiv.org/abs/2611.33874)|null|
 |2026-11-13|Elliptic Sampling: Optimal Interpolant Schedules for Gaussians and Beyond|Cole Becker et.al.|[2611.18542](https://arxiv.org/abs/2611.18542)|null|
 |2026-11-13|Potential Flow, Stress, and Straightness in Flow Matching: Euler Error on Gaussian-Mixture Targets|Zijian Liu et.al.|[2611.18343](https://arxiv.org/abs/2611.18343)|null|
 |2026-11-13|Vessel2Brain: Edge-Aware Multi-Scale Flow Matching for 3D Brain Image Generation from Vessel Masks|Zhi Chen et.al.|[2611.17919](https://arxiv.org/abs/2611.17919)|null|
@@ -22,7 +22,7 @@
 |2026-11-13|Complex Schrödinger Bridges|Dong-Sig Han et.al.|[2611.17746](https://arxiv.org/abs/2611.17746)|null|
 |2026-11-13|Finite speed Ornstein-Uhlenbeck-Kac processes and their applications in generative modeling|Richard Duong et.al.|[2611.17625](https://arxiv.org/abs/2611.17625)|null|
 |2026-11-12|Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training|Gongyue Teng et.al.|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
-|2026-11-12|Sprint3D: Accelerating End-to-End 3D Asset Generation through Pipeline Optimization|Sho Kuno et.al.|[2611.16701](https://arxiv.org/abs/2611.16701)|null|
+|2026-11-12|Sprint3D: Accelerating End-to-End 3D Asset Generation through Pipeline Optimization|Sho Kuno et.al.|[2611.16701](https://arxiv.org/abs/2611.16701)|**[link](https://github.com/AlayaLab/sprint3d)**|
 |2026-11-12|Manifold Attracting Flow Matching: Physics-Constrained Sampling via Continuous Geometric Dynamics|Guanyu Chen et.al.|[2611.16677](https://arxiv.org/abs/2611.16677)|null|
 |2026-11-10|One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge|Ilia Larchenko et.al.|[2611.14432](https://arxiv.org/abs/2611.14432)|null|
 |2026-11-10|UniFlow-RS: Unified Generative Prediction for Heterogeneous Remote-Sensing Tasks|Jianlong He et.al.|[2611.14281](https://arxiv.org/abs/2611.14281)|null|
@@ -330,7 +330,7 @@
 |2026-04-28|Conditional Flow Matching for Probabilistic Downscaling of Maximum 3-day Snowfall in Alaska|Douglas Brinkerhoff et.al.|[2604.25172](https://arxiv.org/abs/2604.25172)|null|
 |2026-04-27|Learning biophysical models of gene regulation with probability flow matching|Suryanarayana Maddu et.al.|[2604.25062](https://arxiv.org/abs/2604.25062)|null|
 |2026-04-23|StyleID: A Perception-Aware Dataset and Metric for Stylization-Agnostic Facial Identity Recognition|Kwan Yun et.al.|[2604.21689](https://arxiv.org/abs/2604.21689)|null|
-|2026-04-23|From Noise to Intent: Anchoring Generative VLA Policies with Residual Bridges|Yiming Zhong et.al.|[2604.21391](https://arxiv.org/abs/2604.21391)|**[link](https://github.com/4DVLab/ResVLA)**|
+|2026-04-23|From Noise to Intent: Anchoring Generative VLA Policies with Residual Bridges|Yiming Zhong et.al.|[2604.21391](https://arxiv.org/abs/2604.21391)|[link](https://github.com/4DVLab/ResVLA)|
 |2026-04-23|CorridorVLA: Explicit Spatial Constraints for Generative Action Heads via Sparse Anchors|Dachong Li et.al.|[2604.21241](https://arxiv.org/abs/2604.21241)|null|
 |2026-04-22|WFM: 3D Wavelet Flow Matching for Ultrafast Multi-Modal MRI Synthesis|Yalcin Tur et.al.|[2604.21146](https://arxiv.org/abs/2604.21146)|null|
 |2026-04-22|Linear Image Generation by Synthesizing Exposure Brackets|Yuekun Dai et.al.|[2604.21008](https://arxiv.org/abs/2604.21008)|[link](https://github.com/ykdai/LinearGen)|
@@ -348,7 +348,7 @@
 |2026-04-19|EmbodiedHead: Real-Time Listening and Speaking Avatar for Conversational Agents|Yu Zhang et.al.|[2604.17211](https://arxiv.org/abs/2604.17211)|null|
 |2026-04-18|FlowRefiner: Flow Matching-Based Iterative Refinement for 3D Turbulent Flow Simulation|Yilong Dai et.al.|[2604.17149](https://arxiv.org/abs/2604.17149)|null|
 |2026-04-18|Anonymization, Not Elimination: Utility-Preserved Speech Anonymization|Yunchong Xiao et.al.|[2604.17000](https://arxiv.org/abs/2604.17000)|null|
-|2026-04-18|CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization|Antonios Kritikos et.al.|[2604.16892](https://arxiv.org/abs/2604.16892)|**[link](https://github.com/ajkrit/CrossFlowDG)**|
+|2026-04-18|CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization|Antonios Kritikos et.al.|[2604.16892](https://arxiv.org/abs/2604.16892)|[link](https://github.com/ajkrit/CrossFlowDG)|
 |2026-04-15|HiVLA: A Visual-Grounded-Centric Hierarchical Embodied Manipulation System|Tianshuo Yang et.al.|[2604.14125](https://arxiv.org/abs/2604.14125)|null|
 |2026-04-15|PRiMeFlow: Capturing Complex Expression Heterogeneity in Perturbation Response Modelling|Zichao Yan et.al.|[2604.13986](https://arxiv.org/abs/2604.13986)|null|
 |2026-04-15|Rethinking Image-to-3D Generation with Sparse Queries: Efficiency, Capacity, and Input-View Bias|Zhiyuan Xu et.al.|[2604.13905](https://arxiv.org/abs/2604.13905)|null|

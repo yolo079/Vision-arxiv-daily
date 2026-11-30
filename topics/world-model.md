@@ -1,19 +1,19 @@
 # World Model
 
-> Updated on 2026.11.26
+> Updated on 2026.11.30
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-25**|**Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models**|Simon Baur et.al.|[2611.34830](https://arxiv.org/abs/2611.34830)|null|
-|**2026-11-25**|**Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models**|Dezhi Luo et.al.|[2611.34813](https://arxiv.org/abs/2611.34813)|null|
-|**2026-11-25**|**Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models**|Ajmain Istiak Apon et.al.|[2611.34739](https://arxiv.org/abs/2611.34739)|null|
-|**2026-11-25**|**WorldInteract: Controllable Streaming Video Generation for Multi-Material Interactions**|Ahmed Hatem et.al.|[2611.34730](https://arxiv.org/abs/2611.34730)|null|
-|**2026-11-25**|**ShowNow: Fine-Grained Speculative Streaming for Responsive World Models**|Yiren Song et.al.|[2611.34693](https://arxiv.org/abs/2611.34693)|null|
-|**2026-11-25**|**Do We Still Need Reinforcement Learning When We Can Read the World Model?**|Mingchao Zhang et.al.|[2611.34656](https://arxiv.org/abs/2611.34656)|null|
-|**2026-11-25**|**Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics**|Chengzhi Zhao et.al.|[2611.34644](https://arxiv.org/abs/2611.34644)|null|
-|**2026-11-25**|**$μ$ MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation**|Devesh Nath et.al.|[2611.34597](https://arxiv.org/abs/2611.34597)|null|
-|**2026-11-25**|**Long-Horizon Planning with Latent World Models via Graph Anchors**|Syed Nazmus Sakib et.al.|[2611.34509](https://arxiv.org/abs/2611.34509)|null|
-|**2026-11-25**|**Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model**|Zanyi Wang et.al.|[2611.34435](https://arxiv.org/abs/2611.34435)|null|
+|2026-11-25|Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models|Simon Baur et.al.|[2611.34830](https://arxiv.org/abs/2611.34830)|null|
+|2026-11-25|Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models|Dezhi Luo et.al.|[2611.34813](https://arxiv.org/abs/2611.34813)|null|
+|2026-11-25|Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models|Ajmain Istiak Apon et.al.|[2611.34739](https://arxiv.org/abs/2611.34739)|null|
+|2026-11-25|WorldInteract: Controllable Streaming Video Generation for Multi-Material Interactions|Ahmed Hatem et.al.|[2611.34730](https://arxiv.org/abs/2611.34730)|null|
+|2026-11-25|ShowNow: Fine-Grained Speculative Streaming for Responsive World Models|Yiren Song et.al.|[2611.34693](https://arxiv.org/abs/2611.34693)|null|
+|2026-11-25|Do We Still Need Reinforcement Learning When We Can Read the World Model?|Mingchao Zhang et.al.|[2611.34656](https://arxiv.org/abs/2611.34656)|null|
+|2026-11-25|Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics|Chengzhi Zhao et.al.|[2611.34644](https://arxiv.org/abs/2611.34644)|null|
+|2026-11-25| $μ$ MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation|Devesh Nath et.al.|[2611.34597](https://arxiv.org/abs/2611.34597)|null|
+|2026-11-25|Long-Horizon Planning with Latent World Models via Graph Anchors|Syed Nazmus Sakib et.al.|[2611.34509](https://arxiv.org/abs/2611.34509)|null|
+|2026-11-25|Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model|Zanyi Wang et.al.|[2611.34435](https://arxiv.org/abs/2611.34435)|null|
 |2026-11-19|ScaleWorld: High-Resolution World Generation through Shared Prediction and Refinement|Yansong Qu et.al.|[2611.26615](https://arxiv.org/abs/2611.26615)|null|
 |2026-11-19|Plan4D: Generative Plannable 4D Worlds|Hangwei Zhang et.al.|[2611.26516](https://arxiv.org/abs/2611.26516)|null|
 |2026-11-19|Monte Carlo Pass Search for Setpieces|Andrew Kang et.al.|[2611.26464](https://arxiv.org/abs/2611.26464)|null|
@@ -281,7 +281,7 @@
 |2026-05-07|Render, Don't Decode: Weight-Space World Models with Latent Structural Disentanglement|Roussel Desmond Nzoyem et.al.|[2605.06298](https://arxiv.org/abs/2605.06298)|null|
 |2026-05-07|EA-WM: Event-Aware Generative World Model with Structured Kinematic-to-Visual Action Fields|Zhaoyang Yang et.al.|[2605.06192](https://arxiv.org/abs/2605.06192)|null|
 |2026-05-07|Causal Reinforcement Learning for Complex Card Games: A Magic The Gathering Benchmark|Cristiano da Costa Cunha et.al.|[2605.06066](https://arxiv.org/abs/2605.06066)|null|
-|2026-05-07|HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning|Haoyun Tang et.al.|[2605.05951](https://arxiv.org/abs/2605.05951)|**[link](https://github.com/HaoyunT/HaM_World)**|
+|2026-05-07|HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning|Haoyun Tang et.al.|[2605.05951](https://arxiv.org/abs/2605.05951)|[link](https://github.com/HaoyunT/HaM_World)|
 |2026-05-06|LoViF 2026 The First Challenge on Holistic Quality Assessment for 4D World Model (PhyScore)|Wei Luo et.al.|[2605.05187](https://arxiv.org/abs/2605.05187)|null|
 |2026-05-06|Executable World Models for ARC-AGI-3 in the Era of Coding Agents|Sergey Rodionov et.al.|[2605.05138](https://arxiv.org/abs/2605.05138)|null|
 |2026-05-05|Implementing True MPI Sessions and Evaluating MPI Initialization Scalability|Hui Zhou et.al.|[2605.03983](https://arxiv.org/abs/2605.03983)|null|
