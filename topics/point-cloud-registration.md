@@ -1,9 +1,10 @@
 # Point Cloud Registration
 
-> Updated on 2026.12.01
+> Updated on 2026.12.06
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios**|Zhichao Gou et.al.|[2612.03804](https://arxiv.org/abs/2612.03804)|null|
 |**2026-11-27**|**Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT**|Chou Mo et.al.|[2611.37901](https://arxiv.org/abs/2611.37901)|null|
 |**2026-11-23**|**Exact Volume-Preserving Diffeomorphic Shear Splitting: Continuous-Discrete Geometric Bounds, Reversible Memory Backpropagation, and Expressivity Frontiers in Volumetric Mapping**|Alvaro Garcia-Casas et.al.|[2611.31343](https://arxiv.org/abs/2611.31343)|null|
 |**2026-11-23**|**GeLiFiSH: Recursive LiDAR Keypoint Estimation with Ground and Moving Object Segmentation**|Nikolaos Stathoulopoulos et.al.|[2611.30402](https://arxiv.org/abs/2611.30402)|null|
