@@ -1,29 +1,29 @@
 # 3D Reconstruction
 
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](https://arxiv.org/abs/2612.06255)|null|
-|**2026-12-03**|**Isoperimetry and Talenti-type theorems for Poisson equation in complete and non-compact Riemannian manifolds**|Vicent Gimeno i Garcia et.al.|[2612.06232](https://arxiv.org/abs/2612.06232)|null|
-|**2026-12-03**|**RealRecon: Learning 3D Reconstruction on Real-World Data**|Nicolas von Lützow et.al.|[2612.06201](https://arxiv.org/abs/2612.06201)|null|
-|**2026-12-03**|**Scalable Transformer Tap Estimation for Realistic MV/LV Distribution Networks**|Senne Stieners et.al.|[2612.06052](https://arxiv.org/abs/2612.06052)|null|
-|**2026-12-03**|**Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence**|Zijian Zhang et.al.|[2612.06016](https://arxiv.org/abs/2612.06016)|null|
-|**2026-12-03**|**SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**|Yuzheng Liu et.al.|[2612.05911](https://arxiv.org/abs/2612.05911)|null|
-|**2026-12-03**|**Bidirectional Transient Amplification in Cascaded Time Modulated Metasurfaces Toward External Wave Interference Detection**|Md Rakibul Alam Bhuyan et.al.|[2612.05867](https://arxiv.org/abs/2612.05867)|null|
-|**2026-12-03**|**Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation**|Roy Velich et.al.|[2612.05610](https://arxiv.org/abs/2612.05610)|null|
-|**2026-12-03**|**CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models**|Fengcheng Yu et.al.|[2612.05381](https://arxiv.org/abs/2612.05381)|null|
-|**2026-12-03**|**ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation**|Yingying Wu et.al.|[2612.05305](https://arxiv.org/abs/2612.05305)|null|
-|**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905](https://arxiv.org/abs/2611.41905)|null|
-|**2026-11-30**|**DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image**|I-Ting Tsai et.al.|[2611.41904](https://arxiv.org/abs/2611.41904)|null|
-|**2026-11-30**|**FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows**|Guy Levy et.al.|[2611.41893](https://arxiv.org/abs/2611.41893)|null|
-|**2026-11-30**|**Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography**|Yanan Liu et.al.|[2611.41753](https://arxiv.org/abs/2611.41753)|null|
-|**2026-11-30**|**Stable3R: Streaming 3D Reconstruction with Stable Geometric References**|Jincheng Xiong et.al.|[2611.41722](https://arxiv.org/abs/2611.41722)|null|
-|**2026-11-30**|**A Dataset and Benchmark for End-of-Life Desktop Disassembly**|Chang Liu et.al.|[2611.41449](https://arxiv.org/abs/2611.41449)|null|
-|**2026-11-30**|**Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**|Jiale Xin et.al.|[2611.41374](https://arxiv.org/abs/2611.41374)|null|
-|**2026-11-30**|**CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction**|Ziyang Huang et.al.|[2611.41251](https://arxiv.org/abs/2611.41251)|null|
-|**2026-11-30**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](https://arxiv.org/abs/2611.41178)|null|
-|**2026-11-30**|**VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction**|Rui Xu et.al.|[2611.41137](https://arxiv.org/abs/2611.41137)|null|
+|2026-12-03|Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes|Gaia Borghi et.al.|[2612.06255](https://arxiv.org/abs/2612.06255)|null|
+|2026-12-03|Isoperimetry and Talenti-type theorems for Poisson equation in complete and non-compact Riemannian manifolds|Vicent Gimeno i Garcia et.al.|[2612.06232](https://arxiv.org/abs/2612.06232)|null|
+|2026-12-03|RealRecon: Learning 3D Reconstruction on Real-World Data|Nicolas von Lützow et.al.|[2612.06201](https://arxiv.org/abs/2612.06201)|null|
+|2026-12-03|Scalable Transformer Tap Estimation for Realistic MV/LV Distribution Networks|Senne Stieners et.al.|[2612.06052](https://arxiv.org/abs/2612.06052)|null|
+|2026-12-03|Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence|Zijian Zhang et.al.|[2612.06016](https://arxiv.org/abs/2612.06016)|null|
+|2026-12-03|SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos|Yuzheng Liu et.al.|[2612.05911](https://arxiv.org/abs/2612.05911)|null|
+|2026-12-03|Bidirectional Transient Amplification in Cascaded Time Modulated Metasurfaces Toward External Wave Interference Detection|Md Rakibul Alam Bhuyan et.al.|[2612.05867](https://arxiv.org/abs/2612.05867)|null|
+|2026-12-03|Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation|Roy Velich et.al.|[2612.05610](https://arxiv.org/abs/2612.05610)|null|
+|2026-12-03|CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models|Fengcheng Yu et.al.|[2612.05381](https://arxiv.org/abs/2612.05381)|null|
+|2026-12-03|ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation|Yingying Wu et.al.|[2612.05305](https://arxiv.org/abs/2612.05305)|null|
+|2026-11-30|Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction|Frano Rajič et.al.|[2611.41905](https://arxiv.org/abs/2611.41905)|null|
+|2026-11-30|DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image|I-Ting Tsai et.al.|[2611.41904](https://arxiv.org/abs/2611.41904)|null|
+|2026-11-30|FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows|Guy Levy et.al.|[2611.41893](https://arxiv.org/abs/2611.41893)|null|
+|2026-11-30|Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography|Yanan Liu et.al.|[2611.41753](https://arxiv.org/abs/2611.41753)|null|
+|2026-11-30|Stable3R: Streaming 3D Reconstruction with Stable Geometric References|Jincheng Xiong et.al.|[2611.41722](https://arxiv.org/abs/2611.41722)|null|
+|2026-11-30|A Dataset and Benchmark for End-of-Life Desktop Disassembly|Chang Liu et.al.|[2611.41449](https://arxiv.org/abs/2611.41449)|null|
+|2026-11-30|Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models|Jiale Xin et.al.|[2611.41374](https://arxiv.org/abs/2611.41374)|null|
+|2026-11-30|CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction|Ziyang Huang et.al.|[2611.41251](https://arxiv.org/abs/2611.41251)|null|
+|2026-11-30|IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction|Guanfeng Tang et.al.|[2611.41178](https://arxiv.org/abs/2611.41178)|null|
+|2026-11-30|VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction|Rui Xu et.al.|[2611.41137](https://arxiv.org/abs/2611.41137)|null|
 |2026-11-25|AnyCam: Anything Can Represent Camera for Video Generation|Weijie Lyu et.al.|[2611.34944](https://arxiv.org/abs/2611.34944)|null|
 |2026-11-25|MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References|Michael Baumgartner et.al.|[2611.34932](https://arxiv.org/abs/2611.34932)|null|
 |2026-11-25|WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion|Yuyang Yin et.al.|[2611.34810](https://arxiv.org/abs/2611.34810)|null|

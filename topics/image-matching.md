@@ -1,24 +1,24 @@
 # Image Matching
 
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](https://arxiv.org/abs/2612.05684)|null|
-|**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](https://arxiv.org/abs/2612.03910)|**[link](https://github.com/LittlePotatoW/microglue)**|
-|**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](https://arxiv.org/abs/2612.01372)|null|
-|**2026-12-01**|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin et.al.|[2612.01161](https://arxiv.org/abs/2612.01161)|null|
-|**2026-12-01**|**UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01001](https://arxiv.org/abs/2612.01001)|**[link](https://github.com/ucsdbiag/UniMedMICS)**|
-|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121](https://arxiv.org/abs/2611.39121)|**[link](https://github.com/sithu31296/keystone)**|
-|**2026-11-26**|**BRIEF Parameter Analysis and the Colour Extension for Texture Classification**|Qinhao Wu et.al.|[2611.36688](https://arxiv.org/abs/2611.36688)|null|
-|**2026-11-26**|**HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance**|Fedor Zolotarev et.al.|[2611.36112](https://arxiv.org/abs/2611.36112)|null|
-|**2026-11-24**|**Learning Agent States for Latent Action Modeling**|Shaoan Xie et.al.|[2611.32017](https://arxiv.org/abs/2611.32017)|null|
-|**2026-11-22**|**Separating Action Allocation from Image Matching in Visual Token Routing**|Chenxi Wang et.al.|[2611.29477](https://arxiv.org/abs/2611.29477)|null|
-|**2026-11-20**|**Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval**|Turhan Can Kargin et.al.|[2611.27490](https://arxiv.org/abs/2611.27490)|null|
-|**2026-11-24**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Jinlin Gan et.al.|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
-|**2026-11-19**|**LBW-NPS: A Local Band-Weighted Noise Power Spectrum Loss for Texture-Preserving Low-Dose CT Denoising**|Fatma Elif Yalçındağ et.al.|[2611.25548](https://arxiv.org/abs/2611.25548)|null|
-|**2026-11-15**|**Mock Observations: Morphological Analysis of Galactic Bars in IllustrisTNG Simulations**|Jun-Yu Gong et.al.|[2611.19884](https://arxiv.org/abs/2611.19884)|null|
-|**2026-11-28**|**OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception**|Quanyun Wu et.al.|[2611.10241](https://arxiv.org/abs/2611.10241)|null|
+|2026-12-03|Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection|Haojin He et.al.|[2612.05684](https://arxiv.org/abs/2612.05684)|null|
+|2026-12-02|MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs|Zhiming Wu et.al.|[2612.03910](https://arxiv.org/abs/2612.03910)|[link](https://github.com/LittlePotatoW/microglue)|
+|2026-12-01|Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images|Jonathan Sterckx et.al.|[2612.01372](https://arxiv.org/abs/2612.01372)|null|
+|2026-12-01|Booster++: Structured Context Learning for Local Descriptor Enhancement|Wenhao Lin et.al.|[2612.01161](https://arxiv.org/abs/2612.01161)|null|
+|2026-12-01|UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation|Soumitri Chattopadhyay et.al.|[2612.01001](https://arxiv.org/abs/2612.01001)|[link](https://github.com/ucsdbiag/UniMedMICS)|
+|2026-11-28|Keystone: Proper Refinement Matters More Than Accurate SfM Initialization|Sithu Aung et.al.|[2611.39121](https://arxiv.org/abs/2611.39121)|[link](https://github.com/sithu31296/keystone)|
+|2026-11-26|BRIEF Parameter Analysis and the Colour Extension for Texture Classification|Qinhao Wu et.al.|[2611.36688](https://arxiv.org/abs/2611.36688)|null|
+|2026-11-26|HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance|Fedor Zolotarev et.al.|[2611.36112](https://arxiv.org/abs/2611.36112)|null|
+|2026-11-24|Learning Agent States for Latent Action Modeling|Shaoan Xie et.al.|[2611.32017](https://arxiv.org/abs/2611.32017)|null|
+|2026-11-22|Separating Action Allocation from Image Matching in Visual Token Routing|Chenxi Wang et.al.|[2611.29477](https://arxiv.org/abs/2611.29477)|null|
+|2026-11-20|Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval|Turhan Can Kargin et.al.|[2611.27490](https://arxiv.org/abs/2611.27490)|null|
+|2026-11-24|HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots|Jinlin Gan et.al.|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
+|2026-11-19|LBW-NPS: A Local Band-Weighted Noise Power Spectrum Loss for Texture-Preserving Low-Dose CT Denoising|Fatma Elif Yalçındağ et.al.|[2611.25548](https://arxiv.org/abs/2611.25548)|null|
+|2026-11-15|Mock Observations: Morphological Analysis of Galactic Bars in IllustrisTNG Simulations|Jun-Yu Gong et.al.|[2611.19884](https://arxiv.org/abs/2611.19884)|null|
+|2026-11-28|OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception|Quanyun Wu et.al.|[2611.10241](https://arxiv.org/abs/2611.10241)|null|
 |2026-11-06|Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation|Pruthvi Nandan Janga et.al.|[2611.09717](https://arxiv.org/abs/2611.09717)|null|
 |2026-11-05|Federated training performs as well as centralized for 3D Latent Diffusion for Diagnosis-Conditioned Brain MRI Synthesis|Abhijith Shaji et.al.|[2611.08771](https://arxiv.org/abs/2611.08771)|null|
 |2026-11-05|USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching|Thanapong Intharah et.al.|[2611.08352](https://arxiv.org/abs/2611.08352)|null|
