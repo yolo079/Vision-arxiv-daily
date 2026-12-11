@@ -18,13 +18,13 @@ title: Point Cloud Registration
     <div class="sidebar-title">Topics</div>
     <a class="sidebar-link active" href="point-cloud-registration.html">Point Cloud Registration <span class="sidebar-count">212</span></a>
     <a class="sidebar-link" href="image-matching.html">Image Matching <span class="sidebar-count">245</span></a>
-    <a class="sidebar-link" href="slam.html">SLAM <span class="sidebar-count">448</span></a>
-    <a class="sidebar-link" href="3d-reconstruction.html">3D Reconstruction <span class="sidebar-count">612</span></a>
-    <a class="sidebar-link" href="novel-view-synthesis.html">Novel View Synthesis <span class="sidebar-count">196</span></a>
-    <a class="sidebar-link" href="visual-localization.html">Visual Localization <span class="sidebar-count">571</span></a>
-    <a class="sidebar-link" href="3d-localization.html">3D Localization <span class="sidebar-count">81</span></a>
+    <a class="sidebar-link" href="slam.html">SLAM <span class="sidebar-count">458</span></a>
+    <a class="sidebar-link" href="3d-reconstruction.html">3D Reconstruction <span class="sidebar-count">622</span></a>
+    <a class="sidebar-link" href="novel-view-synthesis.html">Novel View Synthesis <span class="sidebar-count">206</span></a>
+    <a class="sidebar-link" href="visual-localization.html">Visual Localization <span class="sidebar-count">574</span></a>
+    <a class="sidebar-link" href="3d-localization.html">3D Localization <span class="sidebar-count">82</span></a>
     <a class="sidebar-link" href="world-model.html">World Model <span class="sidebar-count">370</span></a>
-    <a class="sidebar-link" href="flow-matching.html">Flow Matching <span class="sidebar-count">392</span></a>
+    <a class="sidebar-link" href="flow-matching.html">Flow Matching <span class="sidebar-count">402</span></a>
   </nav>
   <section class="reader-list">
     <div class="list-header"><h2>Point Cloud Registration</h2><span>212 papers</span></div>

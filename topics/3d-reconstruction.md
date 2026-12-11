@@ -1,9 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[2612.17240](https://arxiv.org/abs/2612.17240)|null|
+|**2026-12-10**|**Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory**|Pradyumna YM et.al.|[2612.17158](https://arxiv.org/abs/2612.17158)|null|
+|**2026-12-10**|**Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic**|Óscar Marzal Bardón et.al.|[2612.17108](https://arxiv.org/abs/2612.17108)|null|
+|**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](https://arxiv.org/abs/2612.17066)|null|
+|**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](https://arxiv.org/abs/2612.16999)|null|
+|**2026-12-10**|**Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs**|Jason Hughes et.al.|[2612.16950](https://arxiv.org/abs/2612.16950)|null|
+|**2026-12-10**|**TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video**|Guoqing Zheng et.al.|[2612.16838](https://arxiv.org/abs/2612.16838)|null|
+|**2026-12-10**|**Evidence for an Intrinsic Full Superconducting Gap with Finite In-Gap Spectral Weight in Kagome CsV $_3$Sb$_5$**|Qiangtao Sui et.al.|[2612.16812](https://arxiv.org/abs/2612.16812)|null|
+|**2026-12-10**|**TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video**|Xiangyu Sai et.al.|[2612.16588](https://arxiv.org/abs/2612.16588)|null|
+|**2026-12-10**|**Vfly: Learning Visual Dynamics for Drone Flight**|Zhao Tao et.al.|[2612.16377](https://arxiv.org/abs/2612.16377)|null|
 |2026-12-03|Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes|Gaia Borghi et.al.|[2612.06255](https://arxiv.org/abs/2612.06255)|null|
 |2026-12-03|Isoperimetry and Talenti-type theorems for Poisson equation in complete and non-compact Riemannian manifolds|Vicent Gimeno i Garcia et.al.|[2612.06232](https://arxiv.org/abs/2612.06232)|null|
 |2026-12-03|RealRecon: Learning 3D Reconstruction on Real-World Data|Nicolas von Lützow et.al.|[2612.06201](https://arxiv.org/abs/2612.06201)|null|

@@ -1,9 +1,19 @@
 # SLAM
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Quantised GBP: Information Theoretic Compression For Multi-Robot Communication**|Tom Yates et.al.|[2612.17096](https://arxiv.org/abs/2612.17096)|null|
+|**2026-12-09**|**SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM**|Chungjae Choe et.al.|[2612.14392](https://arxiv.org/abs/2612.14392)|**[link](https://github.com/cjchoe-kr/SCALE)**|
+|**2026-12-09**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Zetian Song et.al.|[2612.14377](https://arxiv.org/abs/2612.14377)|**[link](https://github.com/kaname-madoka18/MobileRUA)**|
+|**2026-12-08**|**Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data**|Jui-Te Huang et.al.|[2612.14077](https://arxiv.org/abs/2612.14077)|null|
+|**2026-12-08**|**C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots**|Sumin Hu et.al.|[2612.13812](https://arxiv.org/abs/2612.13812)|null|
+|**2026-12-08**|**AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes**|Nathan Shankar et.al.|[2612.13533](https://arxiv.org/abs/2612.13533)|null|
+|**2026-12-08**|**Journey Dataset: Connecting Scenes and Motion Along a 400km Walk**|Nedko Savov et.al.|[2612.12714](https://arxiv.org/abs/2612.12714)|null|
+|**2026-12-07**|**The Lunar Underground eXplorer (LUX) Mission Concept**|Gilly Elor et.al.|[2612.11968](https://arxiv.org/abs/2612.11968)|null|
+|**2026-12-07**|**FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery**|Ti Wang et.al.|[2612.11369](https://arxiv.org/abs/2612.11369)|null|
+|**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](https://arxiv.org/abs/2612.11255)|null|
 |2026-11-25|GeoSCope: Grounded, Stable and Controllable Driving World Models|Marius Kästingschäfer et.al.|[2611.41463](https://arxiv.org/abs/2611.41463)|null|
 |2026-11-30|FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry|Haoda Zhu et.al.|[2611.40722](https://arxiv.org/abs/2611.40722)|null|
 |2026-11-28|5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview|Benjamin Kiefer et.al.|[2611.38779](https://arxiv.org/abs/2611.38779)|null|

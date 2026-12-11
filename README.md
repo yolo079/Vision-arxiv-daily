@@ -1,8 +1,8 @@
 # 3D Vision arXiv Daily 🚀
 
 > 🌐 Start here: **[GitHub Pages](https://yolo079.github.io/Vision-arxiv-daily/)**
-> Updated on 2026.12.07
-> Topics: 9 | Total papers: 3127
+> Updated on 2026.12.11
+> Topics: 9 | Total papers: 3171
 > Usage instructions: [here](./docs/README.md#usage)
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
 
@@ -18,13 +18,13 @@
 |---|---|---|---|---|
 | 🧭 | Point Cloud Registration | 2026-12-02 | 212 | [Point Cloud Registration](topics/point-cloud-registration.md) |
 | 🧩 | Image Matching | 2026-12-03 | 245 | [Image Matching](topics/image-matching.md) |
-| 🛰️ | SLAM | 2026-11-30 | 448 | [SLAM](topics/slam.md) |
-| 🧱 | 3D Reconstruction | 2026-12-03 | 612 | [3D Reconstruction](topics/3d-reconstruction.md) |
-| 🎥 | Novel View Synthesis | 2026-12-03 | 196 | [Novel View Synthesis](topics/novel-view-synthesis.md) |
-| 🗺️ | Visual Localization | 2026-12-03 | 571 | [Visual Localization](topics/visual-localization.md) |
-| 📍 | 3D Localization | 2026-12-03 | 81 | [3D Localization](topics/3d-localization.md) |
+| 🛰️ | SLAM | 2026-12-10 | 458 | [SLAM](topics/slam.md) |
+| 🧱 | 3D Reconstruction | 2026-12-10 | 622 | [3D Reconstruction](topics/3d-reconstruction.md) |
+| 🎥 | Novel View Synthesis | 2026-12-10 | 206 | [Novel View Synthesis](topics/novel-view-synthesis.md) |
+| 🗺️ | Visual Localization | 2026-12-09 | 574 | [Visual Localization](topics/visual-localization.md) |
+| 📍 | 3D Localization | 2026-12-07 | 82 | [3D Localization](topics/3d-localization.md) |
 | 🌍 | World Model | 2026-12-03 | 370 | [World Model](topics/world-model.md) |
-| 🌊 | Flow Matching | 2026-12-03 | 392 | [Flow Matching](topics/flow-matching.md) |
+| 🌊 | Flow Matching | 2026-12-10 | 402 | [Flow Matching](topics/flow-matching.md) |
 
 ## How It Works
 
