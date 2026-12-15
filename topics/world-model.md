@@ -1,6 +1,6 @@
 # World Model
 
-> Updated on 2026.12.11
+> Updated on 2026.12.15
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -241,9 +241,9 @@
 |2026-06-11|Multi-Agent Embodied Autonomous Driving: From V2X Information Exchange to Shared World Models|Senkang Hu et.al.|[2606.13840](https://arxiv.org/abs/2606.13840)|null|
 |2026-06-11|FlowMo-WM: A World Model with Object Momentum and Hidden Ambient Drift|Yitao Jiang et.al.|[2606.13817](https://arxiv.org/abs/2606.13817)|null|
 |2026-06-11| $μ_0$ : A Scalable 3D Interaction-Trace World Model|Seungjae Lee et.al.|[2606.13769](https://arxiv.org/abs/2606.13769)|null|
-|2026-06-11|RepWAM: World Action Modeling with Representation Visual-Action Tokenizers|Junke Wang et.al.|[2606.13674](https://arxiv.org/abs/2606.13674)|null|
+|2026-06-11|RepWAM: World Action Modeling with Representation Visual-Action Tokenizers|Junke Wang et.al.|[2606.13674](https://arxiv.org/abs/2606.13674)|**[link](https://github.com/wdrink/RepWAM)**|
 |2026-06-11| $\texttt{WEAVER}$ , Better, Faster, Longer: An Effective World Model for Robotic Manipulation|Arnav Kumar Jain et.al.|[2606.13672](https://arxiv.org/abs/2606.13672)|null|
-|2026-06-11|Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning|Zach Studdiford et.al.|[2606.13607](https://arxiv.org/abs/2606.13607)|null|
+|2026-06-11|Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning|Zach Studdiford et.al.|[2606.13607](https://arxiv.org/abs/2606.13607)|**[link](https://github.com/zstud04/llm-shared-mechanisms)**|
 |2026-06-09|Next Forcing: Causal World Modeling with Multi-Chunk Prediction|Gangwei Xu et.al.|[2606.11187](https://arxiv.org/abs/2606.11187)|null|
 |2026-06-09|TacForeSight: Force-Guided Tactile World Model for Contact-Rich Manipulation|Yujie Zang et.al.|[2606.11184](https://arxiv.org/abs/2606.11184)|null|
 |2026-06-09|WorldOlympiad: Can Your World Model Survive a Triathlon?|Yuke Zhao et.al.|[2606.11129](https://arxiv.org/abs/2606.11129)|null|

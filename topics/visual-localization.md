@@ -1,20 +1,20 @@
 # Visual Localization
 
-> Updated on 2026.12.11
+> Updated on 2026.12.15
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
-|**2026-12-06**|**CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking**|Jiawen Wen et.al.|[2612.09833](https://arxiv.org/abs/2612.09833)|null|
-|**2026-12-06**|**Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation**|Azwad Raza Chowdhury et.al.|[2612.09360](https://arxiv.org/abs/2612.09360)|null|
-|**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
-|**2026-12-03**|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
-|**2026-12-03**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|null|
-|**2026-12-01**|**Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
-|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
+|2026-12-09|SEAL: A Single-Event Architecture for In-Sensor Visual Localization|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
+|2026-12-06|CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking|Jiawen Wen et.al.|[2612.09833](https://arxiv.org/abs/2612.09833)|null|
+|2026-12-06|Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation|Azwad Raza Chowdhury et.al.|[2612.09360](https://arxiv.org/abs/2612.09360)|null|
+|2026-12-03|CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
+|2026-12-03|Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
+|2026-12-03|OrthoSLAM: Aerial Localization and Mapping without a Surface Model|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|null|
+|2026-12-01|Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
+|2026-12-01|USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
 |2026-11-27|Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight|Yusuf Günel et.al.|[2612.00042](https://arxiv.org/abs/2612.00042)|null|
-|**2026-12-01**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
-|**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
+|2026-12-01|Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
+|2026-11-28|DescOver: Descriptor Overlap Leaks the Image|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
 |2026-11-27|Localization Is Sufficient for GPS-Denied Aerial Navigation|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
 |2026-11-26|VGGT- $μ$ : Lightweight Relative Pose Regression at Scale|Ludvig Dillén et.al.|[2611.36151](https://arxiv.org/abs/2611.36151)|null|
 |2026-11-26|LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination|Guangyu Li et.al.|[2611.35750](https://arxiv.org/abs/2611.35750)|null|
@@ -139,7 +139,7 @@
 |2026-04-27|Geometric Analysis of Self-Supervised Vision Representations for Semantic Image Retrieval|Esteban Rodríguez-Betancourt et.al.|[2604.24469](https://arxiv.org/abs/2604.24469)|null|
 |2026-04-24|Region Matters: Efficient and Reliable Region-Aware Visual Place Recognition|Shunpeng Chen et.al.|[2604.22390](https://arxiv.org/abs/2604.22390)|null|
 |2026-04-24|Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization|Jeonggon Kim et.al.|[2604.22310](https://arxiv.org/abs/2604.22310)|null|
-|2026-04-24|TEMA: Anchor the Image, Follow the Text for Multi-Modification Composed Image Retrieval|Zixu Li et.al.|[2604.21806](https://arxiv.org/abs/2604.21806)|**[link](https://github.com/iLearn-Lab/ACL26-TEMA)**|
+|2026-04-24|TEMA: Anchor the Image, Follow the Text for Multi-Modification Composed Image Retrieval|Zixu Li et.al.|[2604.21806](https://arxiv.org/abs/2604.21806)|[link](https://github.com/iLearn-Lab/ACL26-TEMA)|
 |2026-04-22|ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval|Zixu Li et.al.|[2604.20358](https://arxiv.org/abs/2604.20358)|[link](https://github.com/iLearn-Lab/CVPR26-ConeSep)|
 |2026-04-22|UniCVR: From Alignment to Reranking for Unified Zero-Shot Composed Visual Retrieval|Haokun Wen et.al.|[2604.20318](https://arxiv.org/abs/2604.20318)|null|
 |2026-04-21|SL(C)AMma: Simultaneous Localisation, (Calibration) and Mapping With a Magnetometer Array|Thomas Edridge et.al.|[2604.19946](https://arxiv.org/abs/2604.19946)|null|
