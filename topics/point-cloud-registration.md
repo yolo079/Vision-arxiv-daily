@@ -1,9 +1,11 @@
 # Point Cloud Registration
 
-> Updated on 2026.12.16
+> Updated on 2026.12.21
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration**|Aleix Francia Albert et.al.|[2612.27150](https://arxiv.org/abs/2612.27150)|null|
+|**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
 |**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749](https://arxiv.org/abs/2612.21749)|**[link](https://github.com/Ben-Lau1/FP-CVO)**|
 |**2026-12-09**|**$π^2$ : A Simple Framework for 2D-to-3D Registration**|Hao Deng et.al.|[2612.14862](https://arxiv.org/abs/2612.14862)|null|
 |**2026-12-09**|**Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling**|Roy Amoyal et.al.|[2612.14494](https://arxiv.org/abs/2612.14494)|null|

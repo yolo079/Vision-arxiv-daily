@@ -1,9 +1,10 @@
 # Image Matching
 
-> Updated on 2026.12.16
+> Updated on 2026.12.21
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](https://arxiv.org/abs/2612.18375)|null|
 |**2026-12-09**|**Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves**|Jaivardhan Biyani et.al.|[2612.14912](https://arxiv.org/abs/2612.14912)|null|
 |**2026-12-09**|**A Spatially Composable Visual Magnitude Direction Enables Causal Control of Quantity Decisions in Vision-Language Models**|Libo Long et.al.|[2612.14485](https://arxiv.org/abs/2612.14485)|null|

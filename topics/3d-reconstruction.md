@@ -1,9 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.12.16
+> Updated on 2026.12.21
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium**|Takayuki Kubo et.al.|[2612.30325](https://arxiv.org/abs/2612.30325)|null|
+|**2026-12-18**|**DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction**|Jia Zhou et.al.|[2612.30103](https://arxiv.org/abs/2612.30103)|null|
+|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](https://arxiv.org/abs/2612.29812)|null|
+|**2026-12-17**|**Energy--reliability tradeoffs at the limits of CMOS voltage scaling**|Trevor McCourt et.al.|[2612.29625](https://arxiv.org/abs/2612.29625)|null|
+|**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy et.al.|[2612.29391](https://arxiv.org/abs/2612.29391)|null|
+|**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](https://arxiv.org/abs/2612.29009)|null|
+|**2026-12-17**|**Multi-Timescale Thermal Doyle-Fuller-Newman Model of LiFePO4 4680 Cells for Dynamic Loads from Milliseconds to Hours**|Remus Teodorescu et.al.|[2612.28995](https://arxiv.org/abs/2612.28995)|null|
+|**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](https://arxiv.org/abs/2612.28885)|null|
+|**2026-12-17**|**High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence**|Laura Neschen et.al.|[2612.28722](https://arxiv.org/abs/2612.28722)|null|
+|**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251](https://arxiv.org/abs/2612.28251)|null|
 |**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](https://arxiv.org/abs/2612.25144)|null|
 |**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124](https://arxiv.org/abs/2612.25124)|null|
 |**2026-12-15**|**JODY: Joint Dynamic Actor Graph and Scene Reconstruction**|Filippo Ghilotti et.al.|[2612.24861](https://arxiv.org/abs/2612.24861)|null|

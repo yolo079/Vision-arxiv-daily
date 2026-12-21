@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.12.16
+> Updated on 2026.12.21
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland**|Shivanshi Asthana et.al.|[2612.31163](https://arxiv.org/abs/2612.31163)|null|
+|**2026-12-18**|**WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells**|Sui Wang et.al.|[2612.31067](https://arxiv.org/abs/2612.31067)|null|
+|**2026-12-18**|**A Bias-Variance Perspective on Diffusion Models and Flow Matching**|Riya Danait et.al.|[2612.30701](https://arxiv.org/abs/2612.30701)|null|
+|**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Bofang Jia et.al.|[2612.30686](https://arxiv.org/abs/2612.30686)|null|
+|**2026-12-18**|**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**|Yi Zhang et.al.|[2612.30448](https://arxiv.org/abs/2612.30448)|null|
+|**2026-12-18**|**BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs**|Sawan Kumar et.al.|[2612.30443](https://arxiv.org/abs/2612.30443)|null|
+|**2026-12-18**|**Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing**|Yifei Jiang et.al.|[2612.30364](https://arxiv.org/abs/2612.30364)|null|
+|**2026-12-18**|**Do 3D Molecular Samplers Need a Neural Network Output at Every Step?**|Xudong Xu et.al.|[2612.30296](https://arxiv.org/abs/2612.30296)|null|
+|**2026-12-18**|**RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction**|Hao Ma et.al.|[2612.30088](https://arxiv.org/abs/2612.30088)|null|
+|**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045](https://arxiv.org/abs/2612.30045)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](https://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](https://arxiv.org/abs/2612.24425)|null|
 |**2026-12-15**|**Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification**|Pingping Zhang et.al.|[2612.24355](https://arxiv.org/abs/2612.24355)|null|
