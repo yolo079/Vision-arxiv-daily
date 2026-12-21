@@ -4,22 +4,22 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-17**|**Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation**|Shri Harish Manoharan et.al.|[2612.29779](https://arxiv.org/abs/2612.29779)|null|
-|**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](https://arxiv.org/abs/2612.28885)|null|
-|**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667](https://arxiv.org/abs/2612.26667)|null|
-|**2026-12-16**|**ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration**|Zuoya Liu et.al.|[2612.26277](https://arxiv.org/abs/2612.26277)|null|
-|**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705](https://arxiv.org/abs/2612.25705)|null|
-|**2026-12-16**|**MITE: Mutual Information Tracking with Event Cameras**|David Dirnfeld et.al.|[2612.25667](https://arxiv.org/abs/2612.25667)|null|
-|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](https://arxiv.org/abs/2612.24835)|null|
-|**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926](https://arxiv.org/abs/2612.23926)|null|
-|**2026-12-14**|**TTRG-Planner: A Robust Multi-Story Global Path Planner**|Liam Boyle et.al.|[2612.22667](https://arxiv.org/abs/2612.22667)|null|
-|**2026-12-14**|**SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots**|Yaxuan Wang et.al.|[2612.22314](https://arxiv.org/abs/2612.22314)|null|
-|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](https://arxiv.org/abs/2612.21135)|null|
-|**2026-12-12**|**MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments**|Lucas B. V. de Cordova et.al.|[2612.20047](https://arxiv.org/abs/2612.20047)|null|
-|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
-|**2026-12-11**|**Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines**|Vlad-Petru Nitu et.al.|[2612.19468](https://arxiv.org/abs/2612.19468)|null|
-|**2026-12-11**|**TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture**|Jun Dong et.al.|[2612.19271](https://arxiv.org/abs/2612.19271)|null|
-|**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840](https://arxiv.org/abs/2612.18840)|null|
+|2026-12-17|Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation|Shri Harish Manoharan et.al.|[2612.29779](https://arxiv.org/abs/2612.29779)|null|
+|2026-12-17|MoM: Metric World Mapping on Maps|Hengyi Wang et.al.|[2612.28885](https://arxiv.org/abs/2612.28885)|null|
+|2026-12-16|SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar|Jan Steckel et.al.|[2612.26667](https://arxiv.org/abs/2612.26667)|null|
+|2026-12-16|ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration|Zuoya Liu et.al.|[2612.26277](https://arxiv.org/abs/2612.26277)|null|
+|2026-12-16|Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors|Justin Yue et.al.|[2612.25705](https://arxiv.org/abs/2612.25705)|null|
+|2026-12-16|MITE: Mutual Information Tracking with Event Cameras|David Dirnfeld et.al.|[2612.25667](https://arxiv.org/abs/2612.25667)|null|
+|2026-12-15|Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video|Pingxin Ku et.al.|[2612.24835](https://arxiv.org/abs/2612.24835)|null|
+|2026-12-15|CROSS 2: Multi-Session Mapping with Change-Robust Relocalization|Jiaming Wang et.al.|[2612.23926](https://arxiv.org/abs/2612.23926)|null|
+|2026-12-14|TTRG-Planner: A Robust Multi-Story Global Path Planner|Liam Boyle et.al.|[2612.22667](https://arxiv.org/abs/2612.22667)|null|
+|2026-12-14|SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots|Yaxuan Wang et.al.|[2612.22314](https://arxiv.org/abs/2612.22314)|null|
+|2026-12-13|StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos|Qiwei Wang et.al.|[2612.21135](https://arxiv.org/abs/2612.21135)|null|
+|2026-12-12|MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments|Lucas B. V. de Cordova et.al.|[2612.20047](https://arxiv.org/abs/2612.20047)|null|
+|2026-12-12|AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
+|2026-12-11|Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines|Vlad-Petru Nitu et.al.|[2612.19468](https://arxiv.org/abs/2612.19468)|null|
+|2026-12-11|TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture|Jun Dong et.al.|[2612.19271](https://arxiv.org/abs/2612.19271)|null|
+|2026-12-11|Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry|Pujith Kachana et.al.|[2612.18840](https://arxiv.org/abs/2612.18840)|null|
 |2026-12-10|Quantised GBP: Information Theoretic Compression For Multi-Robot Communication|Tom Yates et.al.|[2612.17096](https://arxiv.org/abs/2612.17096)|null|
 |2026-12-09|SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM|Chungjae Choe et.al.|[2612.14392](https://arxiv.org/abs/2612.14392)|[link](https://github.com/cjchoe-kr/SCALE)|
 |2026-12-09|MobileRUA: An Agent Framework for Household Mobile Manipulation|Zetian Song et.al.|[2612.14377](https://arxiv.org/abs/2612.14377)|[link](https://github.com/kaname-madoka18/MobileRUA)|
@@ -29,7 +29,7 @@
 |2026-12-08|Journey Dataset: Connecting Scenes and Motion Along a 400km Walk|Nedko Savov et.al.|[2612.12714](https://arxiv.org/abs/2612.12714)|null|
 |2026-12-07|The Lunar Underground eXplorer (LUX) Mission Concept|Gilly Elor et.al.|[2612.11968](https://arxiv.org/abs/2612.11968)|null|
 |2026-12-07|FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery|Ti Wang et.al.|[2612.11369](https://arxiv.org/abs/2612.11369)|null|
-|2026-12-07|RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations|Pengchong Hu et.al.|[2612.11255](https://arxiv.org/abs/2612.11255)|null|
+|2026-12-07|RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations|Pengchong Hu et.al.|[2612.11255](https://arxiv.org/abs/2612.11255)|**[link](https://github.com/MachinePerceptionLab/FlowPlanar-SLAM)**|
 |2026-11-25|GeoSCope: Grounded, Stable and Controllable Driving World Models|Marius Kästingschäfer et.al.|[2611.41463](https://arxiv.org/abs/2611.41463)|null|
 |2026-11-30|FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry|Haoda Zhu et.al.|[2611.40722](https://arxiv.org/abs/2611.40722)|null|
 |2026-11-28|5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview|Benjamin Kiefer et.al.|[2611.38779](https://arxiv.org/abs/2611.38779)|null|

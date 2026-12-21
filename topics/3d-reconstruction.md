@@ -4,26 +4,26 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-18**|**Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium**|Takayuki Kubo et.al.|[2612.30325](https://arxiv.org/abs/2612.30325)|null|
-|**2026-12-18**|**DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction**|Jia Zhou et.al.|[2612.30103](https://arxiv.org/abs/2612.30103)|null|
-|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](https://arxiv.org/abs/2612.29812)|null|
-|**2026-12-17**|**Energy--reliability tradeoffs at the limits of CMOS voltage scaling**|Trevor McCourt et.al.|[2612.29625](https://arxiv.org/abs/2612.29625)|null|
-|**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy et.al.|[2612.29391](https://arxiv.org/abs/2612.29391)|null|
-|**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](https://arxiv.org/abs/2612.29009)|null|
-|**2026-12-17**|**Multi-Timescale Thermal Doyle-Fuller-Newman Model of LiFePO4 4680 Cells for Dynamic Loads from Milliseconds to Hours**|Remus Teodorescu et.al.|[2612.28995](https://arxiv.org/abs/2612.28995)|null|
-|**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](https://arxiv.org/abs/2612.28885)|null|
-|**2026-12-17**|**High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence**|Laura Neschen et.al.|[2612.28722](https://arxiv.org/abs/2612.28722)|null|
-|**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251](https://arxiv.org/abs/2612.28251)|null|
-|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](https://arxiv.org/abs/2612.25144)|null|
-|**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124](https://arxiv.org/abs/2612.25124)|null|
-|**2026-12-15**|**JODY: Joint Dynamic Actor Graph and Scene Reconstruction**|Filippo Ghilotti et.al.|[2612.24861](https://arxiv.org/abs/2612.24861)|null|
-|**2026-12-15**|**PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields**|Jianan Zou et.al.|[2612.24706](https://arxiv.org/abs/2612.24706)|null|
-|**2026-12-15**|**On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery**|Chunyu Dou et.al.|[2612.24560](https://arxiv.org/abs/2612.24560)|null|
-|**2026-12-15**|**Accretion disc evolution during transition from high to low state in dwarf nova V1504 Cyg seen in fast variability observed by Kepler and disc instability simulations**|A. Dobrotka et.al.|[2612.24513](https://arxiv.org/abs/2612.24513)|null|
-|**2026-12-15**|**CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction**|Zhelun Shen et.al.|[2612.24299](https://arxiv.org/abs/2612.24299)|null|
-|**2026-12-15**|**StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos**|Zitong Huang et.al.|[2612.24275](https://arxiv.org/abs/2612.24275)|null|
-|**2026-12-15**|**DeCo: Training-Free Basis Maps for Depth Correction**|Ludvig Dillén et.al.|[2612.24222](https://arxiv.org/abs/2612.24222)|null|
-|**2026-12-15**|**UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body**|Dara Varam et.al.|[2612.24195](https://arxiv.org/abs/2612.24195)|null|
+|2026-12-18|Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium|Takayuki Kubo et.al.|[2612.30325](https://arxiv.org/abs/2612.30325)|null|
+|2026-12-18|DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction|Jia Zhou et.al.|[2612.30103](https://arxiv.org/abs/2612.30103)|null|
+|2026-12-18|C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind|Tuan Duc Ngo et.al.|[2612.29812](https://arxiv.org/abs/2612.29812)|null|
+|2026-12-17|Energy--reliability tradeoffs at the limits of CMOS voltage scaling|Trevor McCourt et.al.|[2612.29625](https://arxiv.org/abs/2612.29625)|null|
+|2026-12-17|Training Thermodynamic Language Models for Code by Semantic Mutational Learning|Sai T. Reddy et.al.|[2612.29391](https://arxiv.org/abs/2612.29391)|null|
+|2026-12-17|Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling|Pingping Cai et.al.|[2612.29009](https://arxiv.org/abs/2612.29009)|null|
+|2026-12-17|Multi-Timescale Thermal Doyle-Fuller-Newman Model of LiFePO4 4680 Cells for Dynamic Loads from Milliseconds to Hours|Remus Teodorescu et.al.|[2612.28995](https://arxiv.org/abs/2612.28995)|null|
+|2026-12-17|MoM: Metric World Mapping on Maps|Hengyi Wang et.al.|[2612.28885](https://arxiv.org/abs/2612.28885)|null|
+|2026-12-17|High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence|Laura Neschen et.al.|[2612.28722](https://arxiv.org/abs/2612.28722)|null|
+|2026-12-17|Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra|Jianli Sun et.al.|[2612.28251](https://arxiv.org/abs/2612.28251)|null|
+|2026-12-15|PokeBot: Physics-Ready Digital Twins from a Phone and a Poke|Yuze Cai et.al.|[2612.25144](https://arxiv.org/abs/2612.25144)|null|
+|2026-12-15|Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation|Kevin Sheridan et.al.|[2612.25124](https://arxiv.org/abs/2612.25124)|null|
+|2026-12-15|JODY: Joint Dynamic Actor Graph and Scene Reconstruction|Filippo Ghilotti et.al.|[2612.24861](https://arxiv.org/abs/2612.24861)|null|
+|2026-12-15|PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields|Jianan Zou et.al.|[2612.24706](https://arxiv.org/abs/2612.24706)|null|
+|2026-12-15|On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery|Chunyu Dou et.al.|[2612.24560](https://arxiv.org/abs/2612.24560)|null|
+|2026-12-15|Accretion disc evolution during transition from high to low state in dwarf nova V1504 Cyg seen in fast variability observed by Kepler and disc instability simulations|A. Dobrotka et.al.|[2612.24513](https://arxiv.org/abs/2612.24513)|null|
+|2026-12-15|CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction|Zhelun Shen et.al.|[2612.24299](https://arxiv.org/abs/2612.24299)|null|
+|2026-12-15|StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos|Zitong Huang et.al.|[2612.24275](https://arxiv.org/abs/2612.24275)|null|
+|2026-12-15|DeCo: Training-Free Basis Maps for Depth Correction|Ludvig Dillén et.al.|[2612.24222](https://arxiv.org/abs/2612.24222)|null|
+|2026-12-15|UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body|Dara Varam et.al.|[2612.24195](https://arxiv.org/abs/2612.24195)|null|
 |2026-12-10|PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents|Yuxuan Xue et.al.|[2612.17240](https://arxiv.org/abs/2612.17240)|null|
 |2026-12-10|Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory|Pradyumna YM et.al.|[2612.17158](https://arxiv.org/abs/2612.17158)|null|
 |2026-12-10|Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic|Óscar Marzal Bardón et.al.|[2612.17108](https://arxiv.org/abs/2612.17108)|null|

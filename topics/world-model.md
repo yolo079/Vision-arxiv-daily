@@ -4,26 +4,26 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-18**|**Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics**|Avirup Das et.al.|[2612.31136](https://arxiv.org/abs/2612.31136)|null|
-|**2026-12-18**|**A scalable architecture for learning economic world models**|Arnau Quera-Bofarull et.al.|[2612.31123](https://arxiv.org/abs/2612.31123)|null|
-|**2026-12-18**|**Physiological world models need an explicit model of observation**|Nicholas Konz et.al.|[2612.31082](https://arxiv.org/abs/2612.31082)|null|
-|**2026-12-18**|**ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback**|Zikai Wang et.al.|[2612.31059](https://arxiv.org/abs/2612.31059)|**[link](https://github.com/ExecWorld/execworld)**|
-|**2026-12-18**|**Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction**|Yunxuan Fang et.al.|[2612.30937](https://arxiv.org/abs/2612.30937)|null|
-|**2026-12-18**|**Res-JEPA: Residual Prediction for Latent World Modeling**|Dongao Cai et.al.|[2612.30832](https://arxiv.org/abs/2612.30832)|null|
-|**2026-12-18**|**Embodied Services: A Critical Review of Commitments, Computation, and Verification in Physical Space**|Hailiang Zhao et.al.|[2612.30828](https://arxiv.org/abs/2612.30828)|null|
-|**2026-12-18**|**CueKernel: Ahead-of-Time Scheduling for Real-Time Action-Conditioned World Models**|Yangming Zhang et.al.|[2612.30404](https://arxiv.org/abs/2612.30404)|null|
-|**2026-12-18**|**ForceWorld: A Force World Simulator with Visual and Force Feedback**|Yefei Chen et.al.|[2612.30334](https://arxiv.org/abs/2612.30334)|null|
-|**2026-12-18**|**STANCE: Contact-Routed World Models for Differentiable Humanoid Control**|Xiaolei Chu et.al.|[2612.30257](https://arxiv.org/abs/2612.30257)|null|
-|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](https://arxiv.org/abs/2612.25140)|null|
-|**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](https://arxiv.org/abs/2612.25117)|null|
-|**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011](https://arxiv.org/abs/2612.25011)|null|
-|**2026-12-15**|**CSVR: Code as a World Simulator, Video Models as Real-Time Renderers**|Junhao Chen et.al.|[2612.25010](https://arxiv.org/abs/2612.25010)|null|
-|**2026-12-15**|**Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models**|Xin Chen et.al.|[2612.24987](https://arxiv.org/abs/2612.24987)|null|
-|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
-|**2026-12-15**|**Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors**|Carmen Wang et.al.|[2612.24874](https://arxiv.org/abs/2612.24874)|null|
-|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](https://arxiv.org/abs/2612.24835)|null|
-|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777](https://arxiv.org/abs/2612.24777)|null|
-|**2026-12-15**|**Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control**|Hang Zhou et.al.|[2612.24638](https://arxiv.org/abs/2612.24638)|null|
+|2026-12-18|Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics|Avirup Das et.al.|[2612.31136](https://arxiv.org/abs/2612.31136)|null|
+|2026-12-18|A scalable architecture for learning economic world models|Arnau Quera-Bofarull et.al.|[2612.31123](https://arxiv.org/abs/2612.31123)|null|
+|2026-12-18|Physiological world models need an explicit model of observation|Nicholas Konz et.al.|[2612.31082](https://arxiv.org/abs/2612.31082)|null|
+|2026-12-18|ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback|Zikai Wang et.al.|[2612.31059](https://arxiv.org/abs/2612.31059)|[link](https://github.com/ExecWorld/execworld)|
+|2026-12-18|Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction|Yunxuan Fang et.al.|[2612.30937](https://arxiv.org/abs/2612.30937)|null|
+|2026-12-18|Res-JEPA: Residual Prediction for Latent World Modeling|Dongao Cai et.al.|[2612.30832](https://arxiv.org/abs/2612.30832)|null|
+|2026-12-18|Embodied Services: A Critical Review of Commitments, Computation, and Verification in Physical Space|Hailiang Zhao et.al.|[2612.30828](https://arxiv.org/abs/2612.30828)|null|
+|2026-12-18|CueKernel: Ahead-of-Time Scheduling for Real-Time Action-Conditioned World Models|Yangming Zhang et.al.|[2612.30404](https://arxiv.org/abs/2612.30404)|null|
+|2026-12-18|ForceWorld: A Force World Simulator with Visual and Force Feedback|Yefei Chen et.al.|[2612.30334](https://arxiv.org/abs/2612.30334)|null|
+|2026-12-18|STANCE: Contact-Routed World Models for Differentiable Humanoid Control|Xiaolei Chu et.al.|[2612.30257](https://arxiv.org/abs/2612.30257)|null|
+|2026-12-15|Tour the World Using Internet Photos|Laith Tahboub et.al.|[2612.25140](https://arxiv.org/abs/2612.25140)|null|
+|2026-12-15|World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration|Taoyuan Yu et.al.|[2612.25117](https://arxiv.org/abs/2612.25117)|null|
+|2026-12-15|BADAS-3-Edge: A Driving World Model That Runs on the Dashcam|Roni Goldshmidt et.al.|[2612.25011](https://arxiv.org/abs/2612.25011)|null|
+|2026-12-15|CSVR: Code as a World Simulator, Video Models as Real-Time Renderers|Junhao Chen et.al.|[2612.25010](https://arxiv.org/abs/2612.25010)|null|
+|2026-12-15|Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models|Xin Chen et.al.|[2612.24987](https://arxiv.org/abs/2612.24987)|null|
+|2026-12-15|HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling|Xinjiang Wang et.al.|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
+|2026-12-15|Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors|Carmen Wang et.al.|[2612.24874](https://arxiv.org/abs/2612.24874)|null|
+|2026-12-15|Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video|Pingxin Ku et.al.|[2612.24835](https://arxiv.org/abs/2612.24835)|null|
+|2026-12-15|Predicting Semantic Latents for Robust and Efficient World-Action Models|Yiming Gong et.al.|[2612.24777](https://arxiv.org/abs/2612.24777)|null|
+|2026-12-15|Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control|Hang Zhou et.al.|[2612.24638](https://arxiv.org/abs/2612.24638)|null|
 |2026-12-03|Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours|Jerry Xiong et.al.|[2612.06312](https://arxiv.org/abs/2612.06312)|null|
 |2026-12-03|Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing|Hao Phung et.al.|[2612.06310](https://arxiv.org/abs/2612.06310)|[link](https://github.com/Cornell-VAILab/DnA)|
 |2026-12-03|Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients|Tianhao Zang et.al.|[2612.06199](https://arxiv.org/abs/2612.06199)|null|
@@ -261,9 +261,9 @@
 |2026-06-11|Multi-Agent Embodied Autonomous Driving: From V2X Information Exchange to Shared World Models|Senkang Hu et.al.|[2606.13840](https://arxiv.org/abs/2606.13840)|null|
 |2026-06-11|FlowMo-WM: A World Model with Object Momentum and Hidden Ambient Drift|Yitao Jiang et.al.|[2606.13817](https://arxiv.org/abs/2606.13817)|null|
 |2026-06-11| $μ_0$ : A Scalable 3D Interaction-Trace World Model|Seungjae Lee et.al.|[2606.13769](https://arxiv.org/abs/2606.13769)|null|
-|2026-06-11|RepWAM: World Action Modeling with Representation Visual-Action Tokenizers|Junke Wang et.al.|[2606.13674](https://arxiv.org/abs/2606.13674)|**[link](https://github.com/wdrink/RepWAM)**|
+|2026-06-11|RepWAM: World Action Modeling with Representation Visual-Action Tokenizers|Junke Wang et.al.|[2606.13674](https://arxiv.org/abs/2606.13674)|[link](https://github.com/wdrink/RepWAM)|
 |2026-06-11| $\texttt{WEAVER}$ , Better, Faster, Longer: An Effective World Model for Robotic Manipulation|Arnav Kumar Jain et.al.|[2606.13672](https://arxiv.org/abs/2606.13672)|null|
-|2026-06-11|Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning|Zach Studdiford et.al.|[2606.13607](https://arxiv.org/abs/2606.13607)|**[link](https://github.com/zstud04/llm-shared-mechanisms)**|
+|2026-06-11|Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning|Zach Studdiford et.al.|[2606.13607](https://arxiv.org/abs/2606.13607)|[link](https://github.com/zstud04/llm-shared-mechanisms)|
 |2026-06-09|Next Forcing: Causal World Modeling with Multi-Chunk Prediction|Gangwei Xu et.al.|[2606.11187](https://arxiv.org/abs/2606.11187)|null|
 |2026-06-09|TacForeSight: Force-Guided Tactile World Model for Contact-Rich Manipulation|Yujie Zang et.al.|[2606.11184](https://arxiv.org/abs/2606.11184)|null|
 |2026-06-09|WorldOlympiad: Can Your World Model Survive a Triathlon?|Yuke Zhao et.al.|[2606.11129](https://arxiv.org/abs/2606.11129)|null|

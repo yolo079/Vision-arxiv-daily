@@ -4,26 +4,26 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-18**|**ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland**|Shivanshi Asthana et.al.|[2612.31163](https://arxiv.org/abs/2612.31163)|null|
-|**2026-12-18**|**WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells**|Sui Wang et.al.|[2612.31067](https://arxiv.org/abs/2612.31067)|null|
-|**2026-12-18**|**A Bias-Variance Perspective on Diffusion Models and Flow Matching**|Riya Danait et.al.|[2612.30701](https://arxiv.org/abs/2612.30701)|null|
-|**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Bofang Jia et.al.|[2612.30686](https://arxiv.org/abs/2612.30686)|null|
-|**2026-12-18**|**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**|Yi Zhang et.al.|[2612.30448](https://arxiv.org/abs/2612.30448)|null|
-|**2026-12-18**|**BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs**|Sawan Kumar et.al.|[2612.30443](https://arxiv.org/abs/2612.30443)|null|
-|**2026-12-18**|**Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing**|Yifei Jiang et.al.|[2612.30364](https://arxiv.org/abs/2612.30364)|null|
-|**2026-12-18**|**Do 3D Molecular Samplers Need a Neural Network Output at Every Step?**|Xudong Xu et.al.|[2612.30296](https://arxiv.org/abs/2612.30296)|null|
-|**2026-12-18**|**RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction**|Hao Ma et.al.|[2612.30088](https://arxiv.org/abs/2612.30088)|null|
-|**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045](https://arxiv.org/abs/2612.30045)|null|
-|**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](https://arxiv.org/abs/2612.24898)|null|
-|**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](https://arxiv.org/abs/2612.24425)|null|
-|**2026-12-15**|**Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification**|Pingping Zhang et.al.|[2612.24355](https://arxiv.org/abs/2612.24355)|null|
-|**2026-12-15**|**Optimal Rates for Distribution Learning with Flow Matching on Compact Domains**|Yuan Gao et.al.|[2612.24225](https://arxiv.org/abs/2612.24225)|null|
-|**2026-12-15**|**Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets**|Vitalii Bondar et.al.|[2612.24199](https://arxiv.org/abs/2612.24199)|null|
-|**2026-12-15**|**Delay-Doppler-Aware Latent Flow Matching for Time-Varying Underwater Acoustic Channel Generation and Replay**|Wenxu Bi et.al.|[2612.24006](https://arxiv.org/abs/2612.24006)|null|
-|**2026-12-15**|**Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection**|Kan Wei et.al.|[2612.23991](https://arxiv.org/abs/2612.23991)|null|
-|**2026-12-15**|**ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking**|Sai Li et.al.|[2612.23959](https://arxiv.org/abs/2612.23959)|null|
-|**2026-12-15**|**IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation**|Ling Cheng et.al.|[2612.23917](https://arxiv.org/abs/2612.23917)|null|
-|**2026-12-15**|**Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL**|Xike Zhang et.al.|[2612.23778](https://arxiv.org/abs/2612.23778)|null|
+|2026-12-18|ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland|Shivanshi Asthana et.al.|[2612.31163](https://arxiv.org/abs/2612.31163)|null|
+|2026-12-18|WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells|Sui Wang et.al.|[2612.31067](https://arxiv.org/abs/2612.31067)|null|
+|2026-12-18|A Bias-Variance Perspective on Diffusion Models and Flow Matching|Riya Danait et.al.|[2612.30701](https://arxiv.org/abs/2612.30701)|null|
+|2026-12-18|Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models|Bofang Jia et.al.|[2612.30686](https://arxiv.org/abs/2612.30686)|null|
+|2026-12-18|PITA: Unified Multimodal Flow Modeling in Raw Pixel Space|Yi Zhang et.al.|[2612.30448](https://arxiv.org/abs/2612.30448)|null|
+|2026-12-18|BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs|Sawan Kumar et.al.|[2612.30443](https://arxiv.org/abs/2612.30443)|null|
+|2026-12-18|Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing|Yifei Jiang et.al.|[2612.30364](https://arxiv.org/abs/2612.30364)|null|
+|2026-12-18|Do 3D Molecular Samplers Need a Neural Network Output at Every Step?|Xudong Xu et.al.|[2612.30296](https://arxiv.org/abs/2612.30296)|null|
+|2026-12-18|RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction|Hao Ma et.al.|[2612.30088](https://arxiv.org/abs/2612.30088)|null|
+|2026-12-18|TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models|Chaoyi Liu et.al.|[2612.30045](https://arxiv.org/abs/2612.30045)|null|
+|2026-12-15|MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series|Gatien Chenu et.al.|[2612.24898](https://arxiv.org/abs/2612.24898)|null|
+|2026-12-15|FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI|Shiran Yu et.al.|[2612.24425](https://arxiv.org/abs/2612.24425)|null|
+|2026-12-15|Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification|Pingping Zhang et.al.|[2612.24355](https://arxiv.org/abs/2612.24355)|null|
+|2026-12-15|Optimal Rates for Distribution Learning with Flow Matching on Compact Domains|Yuan Gao et.al.|[2612.24225](https://arxiv.org/abs/2612.24225)|null|
+|2026-12-15|Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets|Vitalii Bondar et.al.|[2612.24199](https://arxiv.org/abs/2612.24199)|null|
+|2026-12-15|Delay-Doppler-Aware Latent Flow Matching for Time-Varying Underwater Acoustic Channel Generation and Replay|Wenxu Bi et.al.|[2612.24006](https://arxiv.org/abs/2612.24006)|null|
+|2026-12-15|Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection|Kan Wei et.al.|[2612.23991](https://arxiv.org/abs/2612.23991)|null|
+|2026-12-15|ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking|Sai Li et.al.|[2612.23959](https://arxiv.org/abs/2612.23959)|null|
+|2026-12-15|IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation|Ling Cheng et.al.|[2612.23917](https://arxiv.org/abs/2612.23917)|null|
+|2026-12-15|Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL|Xike Zhang et.al.|[2612.23778](https://arxiv.org/abs/2612.23778)|null|
 |2026-12-10|Code as Pixels: Language Model Programs for Better Image Diffusion|Hongyang Du et.al.|[2612.17346](https://arxiv.org/abs/2612.17346)|null|
 |2026-12-10|Learning Acoustic Scene Decomposition|Yiduo Hao et.al.|[2612.17263](https://arxiv.org/abs/2612.17263)|null|
 |2026-12-10|Which SDE Does Bridge Matching Learn from Time Series?|Onno Pfohl et.al.|[2612.17252](https://arxiv.org/abs/2612.17252)|null|

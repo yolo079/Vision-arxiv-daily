@@ -4,19 +4,19 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|**[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)**|
-|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
-|**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|
-|**2026-12-18**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](https://arxiv.org/abs/2612.23898)|null|
-|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
-|**2026-12-12**|**Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting**|Zhaopeng Ma et.al.|[2612.19778](https://arxiv.org/abs/2612.19778)|**[link](https://github.com/zhpma/ObsGS-Loc)**|
-|**2026-12-11**|**Uncertainty-Guided Path Planning for Robust Underwater Localization**|Zibin Lin et.al.|[2612.18633](https://arxiv.org/abs/2612.18633)|null|
-|**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
-|**2026-12-06**|**CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking**|Jiawen Wen et.al.|[2612.09833](https://arxiv.org/abs/2612.09833)|null|
-|**2026-12-06**|**Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation**|Azwad Raza Chowdhury et.al.|[2612.09360](https://arxiv.org/abs/2612.09360)|null|
-|**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
-|**2026-12-03**|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
-|**2026-12-03**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|null|
+|2026-12-17|CrossViewReasoner: Spatial Reasoning for Active Perception|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)|
+|2026-12-17|Privacy-Preserving Token Adaptation for Geometric Foundation Models|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
+|2026-12-16|Conformal Prediction for Reliable Visual Place Recognition|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|
+|2026-12-18|Searching Places in Historical Photo Archives by Fusing Complementary Visual Features|Ratan Sebastian et.al.|[2612.23898](https://arxiv.org/abs/2612.23898)|null|
+|2026-12-12|AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
+|2026-12-12|Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting|Zhaopeng Ma et.al.|[2612.19778](https://arxiv.org/abs/2612.19778)|[link](https://github.com/zhpma/ObsGS-Loc)|
+|2026-12-11|Uncertainty-Guided Path Planning for Robust Underwater Localization|Zibin Lin et.al.|[2612.18633](https://arxiv.org/abs/2612.18633)|null|
+|2026-12-09|SEAL: A Single-Event Architecture for In-Sensor Visual Localization|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
+|2026-12-06|CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking|Jiawen Wen et.al.|[2612.09833](https://arxiv.org/abs/2612.09833)|null|
+|2026-12-06|Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation|Azwad Raza Chowdhury et.al.|[2612.09360](https://arxiv.org/abs/2612.09360)|null|
+|2026-12-03|CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
+|2026-12-03|Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
+|2026-12-03|OrthoSLAM: Aerial Localization and Mapping without a Surface Model|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|null|
 |2026-12-01|Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
 |2026-12-01|USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
 |2026-11-27|Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight|Yusuf Günel et.al.|[2612.00042](https://arxiv.org/abs/2612.00042)|null|
@@ -584,5 +584,5 @@
 |2025-03-09|RoboDesign1M: A Large-scale Dataset for Robot Design Understanding|Tri Le et.al.|[2503.06796](http://arxiv.org/abs/2503.06796)|null|
 |2025-03-09|StructVPR++: Distill Structural and Semantic Knowledge with Weighting Samples for Visual Place Recognition|Yanqing Shen et.al.|[2503.06601](http://arxiv.org/abs/2503.06601)|[link](https://github.com/syqlyx/StructVPR)|
 |2025-03-09|TextInPlace: Indoor Visual Place Recognition in Repetitive Structures with Scene Text Spotting and Verification|Huaqi Tao et.al.|[2503.06501](http://arxiv.org/abs/2503.06501)|[link](https://github.com/hqitao/textinplace)|
-|2025-03-08|NeuraLoc: Visual Localization in Neural Implicit Map with Dual Complementary Features|Hongjia Zhai et.al.|[2503.06117](http://arxiv.org/abs/2503.06117)|null|
+|2025-03-08|NeuraLoc: Visual Localization in Neural Implicit Map with Dual Complementary Features|Hongjia Zhai et.al.|[2503.06117](http://arxiv.org/abs/2503.06117)|**[link](https://github.com/ScientistWorld/2503.06117-neuraloc-visual-localization-in-neural-implicit-map-with-dual-complementary-features)**|
 

@@ -4,24 +4,24 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-18**|**VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting**|Zhang Chen et.al.|[2612.30187](https://arxiv.org/abs/2612.30187)|null|
-|**2026-12-17**|**SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving**|Edoardo Palladin et.al.|[2612.29704](https://arxiv.org/abs/2612.29704)|null|
-|**2026-12-17**|**Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images**|Jameel Hassan et.al.|[2612.29443](https://arxiv.org/abs/2612.29443)|null|
-|**2026-12-17**|**Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models**|Kenta Ito et.al.|[2612.27869](https://arxiv.org/abs/2612.27869)|null|
-|**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727](https://arxiv.org/abs/2612.27727)|null|
-|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](https://arxiv.org/abs/2612.26485)|null|
-|**2026-12-16**|**Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs**|Yusei Koen et.al.|[2612.25825](https://arxiv.org/abs/2612.25825)|null|
-|**2026-12-15**|**Inferred Shading: GPU-Guided Neural Rendering**|Mrutunjayya Mrutunjayya et.al.|[2612.25612](https://arxiv.org/abs/2612.25612)|null|
-|**2026-12-15**|**TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization**|Cong Pan et.al.|[2612.25006](https://arxiv.org/abs/2612.25006)|null|
-|**2026-12-15**|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan et.al.|[2612.24039](https://arxiv.org/abs/2612.24039)|null|
-|**2026-12-15**|**Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning**|Haoyu Guo et.al.|[2612.23932](https://arxiv.org/abs/2612.23932)|null|
-|**2026-12-15**|**ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability**|Quyen Nguyen Duc et.al.|[2612.23853](https://arxiv.org/abs/2612.23853)|null|
-|**2026-12-15**|**PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views**|Yibin Zhao et.al.|[2612.23577](https://arxiv.org/abs/2612.23577)|null|
-|**2026-12-14**|**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**|Khiem Vuong et.al.|[2612.22924](https://arxiv.org/abs/2612.22924)|null|
-|**2026-12-14**|**ShinySDF: Neural Surface Rendering for Anisotropic Reflectance**|Albert Barreiro et.al.|[2612.22592](https://arxiv.org/abs/2612.22592)|null|
-|**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300](https://arxiv.org/abs/2612.22300)|null|
-|**2026-12-14**|**RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination**|Qinghua Zhang et.al.|[2612.21736](https://arxiv.org/abs/2612.21736)|null|
-|**2026-12-14**|**Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes**|Yunqi Gao et.al.|[2612.21437](https://arxiv.org/abs/2612.21437)|null|
+|2026-12-18|VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting|Zhang Chen et.al.|[2612.30187](https://arxiv.org/abs/2612.30187)|null|
+|2026-12-17|SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving|Edoardo Palladin et.al.|[2612.29704](https://arxiv.org/abs/2612.29704)|null|
+|2026-12-17|Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images|Jameel Hassan et.al.|[2612.29443](https://arxiv.org/abs/2612.29443)|null|
+|2026-12-17|Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models|Kenta Ito et.al.|[2612.27869](https://arxiv.org/abs/2612.27869)|null|
+|2026-12-17|RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig|Vladislav Lomtev et.al.|[2612.27727](https://arxiv.org/abs/2612.27727)|null|
+|2026-12-16|RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis|Tao Wang et.al.|[2612.26485](https://arxiv.org/abs/2612.26485)|null|
+|2026-12-16|Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs|Yusei Koen et.al.|[2612.25825](https://arxiv.org/abs/2612.25825)|null|
+|2026-12-15|Inferred Shading: GPU-Guided Neural Rendering|Mrutunjayya Mrutunjayya et.al.|[2612.25612](https://arxiv.org/abs/2612.25612)|null|
+|2026-12-15|TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization|Cong Pan et.al.|[2612.25006](https://arxiv.org/abs/2612.25006)|null|
+|2026-12-15|ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations|Yu Fan et.al.|[2612.24039](https://arxiv.org/abs/2612.24039)|null|
+|2026-12-15|Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning|Haoyu Guo et.al.|[2612.23932](https://arxiv.org/abs/2612.23932)|null|
+|2026-12-15|ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability|Quyen Nguyen Duc et.al.|[2612.23853](https://arxiv.org/abs/2612.23853)|null|
+|2026-12-15|PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views|Yibin Zhao et.al.|[2612.23577](https://arxiv.org/abs/2612.23577)|null|
+|2026-12-14|Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning|Khiem Vuong et.al.|[2612.22924](https://arxiv.org/abs/2612.22924)|null|
+|2026-12-14|ShinySDF: Neural Surface Rendering for Anisotropic Reflectance|Albert Barreiro et.al.|[2612.22592](https://arxiv.org/abs/2612.22592)|null|
+|2026-12-14|PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering|Tao Cheng et.al.|[2612.22300](https://arxiv.org/abs/2612.22300)|null|
+|2026-12-14|RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination|Qinghua Zhang et.al.|[2612.21736](https://arxiv.org/abs/2612.21736)|null|
+|2026-12-14|Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes|Yunqi Gao et.al.|[2612.21437](https://arxiv.org/abs/2612.21437)|null|
 |2026-12-10|DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation|Tianyi Yang et.al.|[2612.17071](https://arxiv.org/abs/2612.17071)|null|
 |2026-12-10|Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision|Ahmed Bourouis et.al.|[2612.16999](https://arxiv.org/abs/2612.16999)|null|
 |2026-12-10|MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing|Bainian Liu et.al.|[2612.16948](https://arxiv.org/abs/2612.16948)|null|
