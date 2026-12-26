@@ -1,9 +1,19 @@
 # Novel View Synthesis
 
-> Updated on 2026.12.21
+> Updated on 2026.12.26
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction**|Stanley Edward et.al.|[2612.40857](https://arxiv.org/abs/2612.40857)|null|
+|**2026-12-23**|**WorldVerse: Any Views To Compose, One World To Traverse**|Yuxue Yang et.al.|[2612.39578](https://arxiv.org/abs/2612.39578)|null|
+|**2026-12-23**|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang et.al.|[2612.38685](https://arxiv.org/abs/2612.38685)|null|
+|**2026-12-23**|**Memor: Scaling Flexible Memory Decoding for Spatial Intelligence**|Nikhil Keetha et.al.|[2612.38632](https://arxiv.org/abs/2612.38632)|null|
+|**2026-12-23**|**ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS**|Weijie Wang et.al.|[2612.38455](https://arxiv.org/abs/2612.38455)|null|
+|**2026-12-22**|**Painter's GS: Progressive Residual Learning for Gaussian Splatting**|Jongyoon Kim et.al.|[2612.37777](https://arxiv.org/abs/2612.37777)|null|
+|**2026-12-21**|**RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering**|Ramin Nakhli et.al.|[2612.35623](https://arxiv.org/abs/2612.35623)|null|
+|**2026-12-21**|**SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling**|Ruishu Zhu et.al.|[2612.34595](https://arxiv.org/abs/2612.34595)|null|
+|**2026-12-21**|**PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport**|Minchao Jiang et.al.|[2612.34562](https://arxiv.org/abs/2612.34562)|**[link](https://github.com/JamChaos/PixWorld4D)**|
+|**2026-12-21**|**The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian**|Jinwoo Lee et.al.|[2612.33904](https://arxiv.org/abs/2612.33904)|null|
 |2026-12-18|VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting|Zhang Chen et.al.|[2612.30187](https://arxiv.org/abs/2612.30187)|null|
 |2026-12-17|SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving|Edoardo Palladin et.al.|[2612.29704](https://arxiv.org/abs/2612.29704)|null|
 |2026-12-17|Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images|Jameel Hassan et.al.|[2612.29443](https://arxiv.org/abs/2612.29443)|null|

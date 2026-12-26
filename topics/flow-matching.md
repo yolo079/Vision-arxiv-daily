@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.12.21
+> Updated on 2026.12.26
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](https://arxiv.org/abs/2612.41454)|null|
+|**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](https://arxiv.org/abs/2612.41449)|null|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](https://arxiv.org/abs/2612.41447)|null|
+|**2026-12-24**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Om Govind Jha et.al.|[2612.41405](https://arxiv.org/abs/2612.41405)|null|
+|**2026-12-24**|**Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning**|Jiaqi Wen et.al.|[2612.41298](https://arxiv.org/abs/2612.41298)|null|
+|**2026-12-24**|**WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity**|Man Jiang et.al.|[2612.41293](https://arxiv.org/abs/2612.41293)|null|
+|**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128](https://arxiv.org/abs/2612.41128)|null|
+|**2026-12-24**|**PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models**|Lngel Kyo et.al.|[2612.41052](https://arxiv.org/abs/2612.41052)|null|
+|**2026-12-24**|**Correcting Stochastic Sampling in Coupled Flow Matching**|Yingzhen Zhang et.al.|[2612.40989](https://arxiv.org/abs/2612.40989)|null|
+|**2026-12-24**|**Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction**|Qiming He et.al.|[2612.40915](https://arxiv.org/abs/2612.40915)|null|
 |2026-12-18|ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland|Shivanshi Asthana et.al.|[2612.31163](https://arxiv.org/abs/2612.31163)|null|
 |2026-12-18|WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells|Sui Wang et.al.|[2612.31067](https://arxiv.org/abs/2612.31067)|null|
 |2026-12-18|A Bias-Variance Perspective on Diffusion Models and Flow Matching|Riya Danait et.al.|[2612.30701](https://arxiv.org/abs/2612.30701)|null|

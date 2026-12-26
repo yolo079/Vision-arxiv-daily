@@ -1,14 +1,19 @@
 # Visual Localization
 
-> Updated on 2026.12.21
+> Updated on 2026.12.26
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-17|CrossViewReasoner: Spatial Reasoning for Active Perception|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)|
-|2026-12-17|Privacy-Preserving Token Adaptation for Geometric Foundation Models|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
-|2026-12-16|Conformal Prediction for Reliable Visual Place Recognition|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|
-|2026-12-18|Searching Places in Historical Photo Archives by Fusing Complementary Visual Features|Ratan Sebastian et.al.|[2612.23898](https://arxiv.org/abs/2612.23898)|null|
-|2026-12-12|AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
+|**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240](https://arxiv.org/abs/2612.38240)|null|
+|**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](https://arxiv.org/abs/2612.37525)|**[link](https://github.com/ZizhuoLi/ReCoLoc)**|
+|**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846](https://arxiv.org/abs/2612.36846)|null|
+|**2026-12-20**|**UniCross: Unified Understanding and Generation across Satellite and Street Views**|Zhexiao Xiong et.al.|[2612.33724](https://arxiv.org/abs/2612.33724)|null|
+|**2026-12-20**|**MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement**|Wanhao Liu et.al.|[2612.32751](https://arxiv.org/abs/2612.32751)|null|
+|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|**[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)**|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
+|**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|
+|**2026-12-18**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](https://arxiv.org/abs/2612.23898)|null|
+|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
 |2026-12-12|Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting|Zhaopeng Ma et.al.|[2612.19778](https://arxiv.org/abs/2612.19778)|[link](https://github.com/zhpma/ObsGS-Loc)|
 |2026-12-11|Uncertainty-Guided Path Planning for Robust Underwater Localization|Zibin Lin et.al.|[2612.18633](https://arxiv.org/abs/2612.18633)|null|
 |2026-12-09|SEAL: A Single-Event Architecture for In-Sensor Visual Localization|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
