@@ -1,19 +1,19 @@
 # World Model
 
-> Updated on 2026.12.26
+> Updated on 2026.12.28
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](https://arxiv.org/abs/2612.41455)|null|
-|**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](https://arxiv.org/abs/2612.41448)|null|
-|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](https://arxiv.org/abs/2612.41447)|null|
-|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](https://arxiv.org/abs/2612.41421)|null|
-|**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents**|Yuanshuai Li et.al.|[2612.41331](https://arxiv.org/abs/2612.41331)|null|
-|**2026-12-24**|**SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model**|Yuqi Chen et.al.|[2612.41259](https://arxiv.org/abs/2612.41259)|null|
-|**2026-12-24**|**Spatial World Model: Spatially Structured Latent Dynamics and Planning**|Chi-Yao Huang et.al.|[2612.41156](https://arxiv.org/abs/2612.41156)|null|
-|**2026-12-24**|**World2Code: Rethinking the Role of Video Diffusion in Code World Models**|Xuechen Wang et.al.|[2612.41084](https://arxiv.org/abs/2612.41084)|null|
-|**2026-12-24**|**ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**|Bohao Liao et.al.|[2612.41074](https://arxiv.org/abs/2612.41074)|null|
-|**2026-12-24**|**PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models**|Lngel Kyo et.al.|[2612.41052](https://arxiv.org/abs/2612.41052)|null|
+|2026-12-24|WorldShop: Training-Free Scene Editing for Interactive World Models|Kiymet Akdemir et.al.|[2612.41455](https://arxiv.org/abs/2612.41455)|null|
+|2026-12-24|Motion World Models for Robot Control|Xiang Li et.al.|[2612.41448](https://arxiv.org/abs/2612.41448)|null|
+|2026-12-24|Strongly Language-Centric Causal World Models|Shengqu Cai et.al.|[2612.41447](https://arxiv.org/abs/2612.41447)|null|
+|2026-12-24|Learning to Trade Efficiently with Financial World Models|Humzah Merchant et.al.|[2612.41421](https://arxiv.org/abs/2612.41421)|null|
+|2026-12-24|GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents|Yuanshuai Li et.al.|[2612.41331](https://arxiv.org/abs/2612.41331)|null|
+|2026-12-24|SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model|Yuqi Chen et.al.|[2612.41259](https://arxiv.org/abs/2612.41259)|null|
+|2026-12-24|Spatial World Model: Spatially Structured Latent Dynamics and Planning|Chi-Yao Huang et.al.|[2612.41156](https://arxiv.org/abs/2612.41156)|null|
+|2026-12-24|World2Code: Rethinking the Role of Video Diffusion in Code World Models|Xuechen Wang et.al.|[2612.41084](https://arxiv.org/abs/2612.41084)|null|
+|2026-12-24|ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents|Bohao Liao et.al.|[2612.41074](https://arxiv.org/abs/2612.41074)|null|
+|2026-12-24|PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models|Lngel Kyo et.al.|[2612.41052](https://arxiv.org/abs/2612.41052)|null|
 |2026-12-18|Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics|Avirup Das et.al.|[2612.31136](https://arxiv.org/abs/2612.31136)|null|
 |2026-12-18|A scalable architecture for learning economic world models|Arnau Quera-Bofarull et.al.|[2612.31123](https://arxiv.org/abs/2612.31123)|null|
 |2026-12-18|Physiological world models need an explicit model of observation|Nicholas Konz et.al.|[2612.31082](https://arxiv.org/abs/2612.31082)|null|

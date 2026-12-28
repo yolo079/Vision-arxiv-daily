@@ -1,19 +1,19 @@
 # SLAM
 
-> Updated on 2026.12.26
+> Updated on 2026.12.28
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154](https://arxiv.org/abs/2612.41154)|null|
-|**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](https://arxiv.org/abs/2612.41122)|null|
-|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073](https://arxiv.org/abs/2612.41073)|null|
-|**2026-12-24**|**Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions**|Junsung Park et.al.|[2612.40520](https://arxiv.org/abs/2612.40520)|null|
-|**2026-12-24**|**NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements**|Aniket Gupta et.al.|[2612.40204](https://arxiv.org/abs/2612.40204)|null|
-|**2026-12-23**|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu et.al.|[2612.40092](https://arxiv.org/abs/2612.40092)|null|
-|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|
-|**2026-12-22**|**Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions**|Mohamed Gallai et.al.|[2612.36775](https://arxiv.org/abs/2612.36775)|null|
-|**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Xudong Jiang et.al.|[2612.35478](https://arxiv.org/abs/2612.35478)|null|
-|**2026-12-21**|**RewriteSLAM: Rewriting Visual Memory for a Changing World**|Chang Sun et.al.|[2612.34614](https://arxiv.org/abs/2612.34614)|null|
+|2026-12-24|GeoMo: Geometry Is Enough for Camera-Motion Recognition|Zeteng Lin et.al.|[2612.41154](https://arxiv.org/abs/2612.41154)|null|
+|2026-12-24|HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model|Junxiang Pang et.al.|[2612.41122](https://arxiv.org/abs/2612.41122)|null|
+|2026-12-24|AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping|Lipu Zhou et.al.|[2612.41073](https://arxiv.org/abs/2612.41073)|null|
+|2026-12-24|Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions|Junsung Park et.al.|[2612.40520](https://arxiv.org/abs/2612.40520)|null|
+|2026-12-24|NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements|Aniket Gupta et.al.|[2612.40204](https://arxiv.org/abs/2612.40204)|null|
+|2026-12-23|Blink: Efficient Egocentric Video Labeling for Robot Foundation Models|Runyu Lu et.al.|[2612.40092](https://arxiv.org/abs/2612.40092)|null|
+|2026-12-22|Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|
+|2026-12-22|Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions|Mohamed Gallai et.al.|[2612.36775](https://arxiv.org/abs/2612.36775)|null|
+|2026-12-21|DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction|Xudong Jiang et.al.|[2612.35478](https://arxiv.org/abs/2612.35478)|null|
+|2026-12-21|RewriteSLAM: Rewriting Visual Memory for a Changing World|Chang Sun et.al.|[2612.34614](https://arxiv.org/abs/2612.34614)|null|
 |2026-12-17|Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation|Shri Harish Manoharan et.al.|[2612.29779](https://arxiv.org/abs/2612.29779)|null|
 |2026-12-17|MoM: Metric World Mapping on Maps|Hengyi Wang et.al.|[2612.28885](https://arxiv.org/abs/2612.28885)|null|
 |2026-12-16|SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar|Jan Steckel et.al.|[2612.26667](https://arxiv.org/abs/2612.26667)|null|
@@ -39,7 +39,7 @@
 |2026-12-08|Journey Dataset: Connecting Scenes and Motion Along a 400km Walk|Nedko Savov et.al.|[2612.12714](https://arxiv.org/abs/2612.12714)|null|
 |2026-12-07|The Lunar Underground eXplorer (LUX) Mission Concept|Gilly Elor et.al.|[2612.11968](https://arxiv.org/abs/2612.11968)|null|
 |2026-12-07|FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery|Ti Wang et.al.|[2612.11369](https://arxiv.org/abs/2612.11369)|null|
-|2026-12-07|RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations|Pengchong Hu et.al.|[2612.11255](https://arxiv.org/abs/2612.11255)|**[link](https://github.com/MachinePerceptionLab/FlowPlanar-SLAM)**|
+|2026-12-07|RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations|Pengchong Hu et.al.|[2612.11255](https://arxiv.org/abs/2612.11255)|[link](https://github.com/MachinePerceptionLab/FlowPlanar-SLAM)|
 |2026-11-25|GeoSCope: Grounded, Stable and Controllable Driving World Models|Marius Kästingschäfer et.al.|[2611.41463](https://arxiv.org/abs/2611.41463)|null|
 |2026-11-30|FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry|Haoda Zhu et.al.|[2611.40722](https://arxiv.org/abs/2611.40722)|null|
 |2026-11-28|5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview|Benjamin Kiefer et.al.|[2611.38779](https://arxiv.org/abs/2611.38779)|null|

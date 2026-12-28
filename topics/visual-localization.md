@@ -1,19 +1,19 @@
 # Visual Localization
 
-> Updated on 2026.12.26
+> Updated on 2026.12.28
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240](https://arxiv.org/abs/2612.38240)|null|
-|**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](https://arxiv.org/abs/2612.37525)|**[link](https://github.com/ZizhuoLi/ReCoLoc)**|
-|**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846](https://arxiv.org/abs/2612.36846)|null|
-|**2026-12-20**|**UniCross: Unified Understanding and Generation across Satellite and Street Views**|Zhexiao Xiong et.al.|[2612.33724](https://arxiv.org/abs/2612.33724)|null|
-|**2026-12-20**|**MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement**|Wanhao Liu et.al.|[2612.32751](https://arxiv.org/abs/2612.32751)|null|
-|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|**[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)**|
-|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
-|**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|
-|**2026-12-18**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](https://arxiv.org/abs/2612.23898)|null|
-|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
+|2026-12-23|GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction|Jaehun Kim et.al.|[2612.38240](https://arxiv.org/abs/2612.38240)|null|
+|2026-12-23|Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization|Zizhuo Li et.al.|[2612.37525](https://arxiv.org/abs/2612.37525)|[link](https://github.com/ZizhuoLi/ReCoLoc)|
+|2026-12-22|R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization|Yibin Ye et.al.|[2612.36846](https://arxiv.org/abs/2612.36846)|null|
+|2026-12-20|UniCross: Unified Understanding and Generation across Satellite and Street Views|Zhexiao Xiong et.al.|[2612.33724](https://arxiv.org/abs/2612.33724)|null|
+|2026-12-20|MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement|Wanhao Liu et.al.|[2612.32751](https://arxiv.org/abs/2612.32751)|null|
+|2026-12-17|CrossViewReasoner: Spatial Reasoning for Active Perception|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)|
+|2026-12-17|Privacy-Preserving Token Adaptation for Geometric Foundation Models|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
+|2026-12-16|Conformal Prediction for Reliable Visual Place Recognition|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|
+|2026-12-18|Searching Places in Historical Photo Archives by Fusing Complementary Visual Features|Ratan Sebastian et.al.|[2612.23898](https://arxiv.org/abs/2612.23898)|null|
+|2026-12-12|AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
 |2026-12-12|Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting|Zhaopeng Ma et.al.|[2612.19778](https://arxiv.org/abs/2612.19778)|[link](https://github.com/zhpma/ObsGS-Loc)|
 |2026-12-11|Uncertainty-Guided Path Planning for Robust Underwater Localization|Zibin Lin et.al.|[2612.18633](https://arxiv.org/abs/2612.18633)|null|
 |2026-12-09|SEAL: A Single-Event Architecture for In-Sensor Visual Localization|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
@@ -184,11 +184,11 @@
 |2026-04-06|CraterBench-R: Instance-Level Crater Retrieval for Planetary Scale|Jichao Fang et.al.|[2604.06245](https://arxiv.org/abs/2604.06245)|null|
 |2026-04-07|Stealthy and Adjustable Text-Guided Backdoor Attacks on Multimodal Pretrained Models|Yiyang Zhang et.al.|[2604.05809](https://arxiv.org/abs/2604.05809)|null|
 |2026-04-07|WRF4CIR: Weight-Regularized Fine-Tuning Network for Composed Image Retrieval|Yizhuo Xu et.al.|[2604.05583](https://arxiv.org/abs/2604.05583)|null|
-|2026-04-07|LSGS-Loc: Towards Robust 3DGS-Based Visual Localization for Large-Scale UAV Scenarios|Xiang Zhang et.al.|[2604.05402](https://arxiv.org/abs/2604.05402)|null|
-|2026-04-07|Beyond Semantic Search: Towards Referential Anchoring in Composed Image Retrieval|Yuxin Yang et.al.|[2604.05393](https://arxiv.org/abs/2604.05393)|null|
+|2026-04-07|LSGS-Loc: Towards Robust 3DGS-Based Visual Localization for Large-Scale UAV Scenarios|Xiang Zhang et.al.|[2604.05402](https://arxiv.org/abs/2604.05402)|**[link](https://github.com/xzhang-z/LSGS-Loc)**|
+|2026-04-07|Beyond Semantic Search: Towards Referential Anchoring in Composed Image Retrieval|Yuxin Yang et.al.|[2604.05393](https://arxiv.org/abs/2604.05393)|**[link](https://github.com/HaHaJun1101/OACIR)**|
 |2026-04-06|MPTF-Net: Multi-view Pyramid Transformer Fusion Network for LiDAR-based Place Recognition|Shuyuan Li et.al.|[2604.04513](https://arxiv.org/abs/2604.04513)|null|
-|2026-03-31|MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network|Guozhi Qiu et.al.|[2603.29291](https://arxiv.org/abs/2603.29291)|null|
-|2026-03-29|RHO: Robust Holistic OSM-Based Metric Cross-View Geo-Localization|Junwei Zheng et.al.|[2603.27758](https://arxiv.org/abs/2603.27758)|null|
+|2026-03-31|MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network|Guozhi Qiu et.al.|[2603.29291](https://arxiv.org/abs/2603.29291)|**[link](https://github.com/iLearn-Lab/ICASSP26-MELT)**|
+|2026-03-29|RHO: Robust Holistic OSM-Based Metric Cross-View Geo-Localization|Junwei Zheng et.al.|[2603.27758](https://arxiv.org/abs/2603.27758)|**[link](https://github.com/AtmanDai/RHO)**|
 |2026-03-29|NeedleDB: A Generative-AI Based System for Accurate and Efficient Image Retrieval using Complex Natural Language Queries|Mahdi Erfanian et.al.|[2603.27464](https://arxiv.org/abs/2603.27464)|null|
 |2026-03-27|Beyond MACs: Hardware Efficient Architecture Design for Vision Backbones|Moritz Nottebaum et.al.|[2603.26551](https://arxiv.org/abs/2603.26551)|null|
 |2026-03-27|HINT: Composed Image Retrieval with Dual-path Compositional Contextualized Network|Mingyu Zhang et.al.|[2603.26341](https://arxiv.org/abs/2603.26341)|[link](https://github.com/iLearn-Lab/ICASSP26-HINT)|
@@ -589,5 +589,5 @@
 |2025-03-09|RoboDesign1M: A Large-scale Dataset for Robot Design Understanding|Tri Le et.al.|[2503.06796](http://arxiv.org/abs/2503.06796)|null|
 |2025-03-09|StructVPR++: Distill Structural and Semantic Knowledge with Weighting Samples for Visual Place Recognition|Yanqing Shen et.al.|[2503.06601](http://arxiv.org/abs/2503.06601)|[link](https://github.com/syqlyx/StructVPR)|
 |2025-03-09|TextInPlace: Indoor Visual Place Recognition in Repetitive Structures with Scene Text Spotting and Verification|Huaqi Tao et.al.|[2503.06501](http://arxiv.org/abs/2503.06501)|[link](https://github.com/hqitao/textinplace)|
-|2025-03-08|NeuraLoc: Visual Localization in Neural Implicit Map with Dual Complementary Features|Hongjia Zhai et.al.|[2503.06117](http://arxiv.org/abs/2503.06117)|**[link](https://github.com/ScientistWorld/2503.06117-neuraloc-visual-localization-in-neural-implicit-map-with-dual-complementary-features)**|
+|2025-03-08|NeuraLoc: Visual Localization in Neural Implicit Map with Dual Complementary Features|Hongjia Zhai et.al.|[2503.06117](http://arxiv.org/abs/2503.06117)|[link](https://github.com/ScientistWorld/2503.06117-neuraloc-visual-localization-in-neural-implicit-map-with-dual-complementary-features)|
 

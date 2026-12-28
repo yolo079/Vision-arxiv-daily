@@ -1,19 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.12.26
+> Updated on 2026.12.28
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](https://arxiv.org/abs/2612.41456)|null|
-|**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154](https://arxiv.org/abs/2612.41154)|null|
-|**2026-12-24**|**FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction**|Jiacheng Zuo et.al.|[2612.41130](https://arxiv.org/abs/2612.41130)|null|
-|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073](https://arxiv.org/abs/2612.41073)|null|
-|**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950](https://arxiv.org/abs/2612.40950)|null|
-|**2026-12-24**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery**|Wanyun Li et.al.|[2612.40864](https://arxiv.org/abs/2612.40864)|null|
-|**2026-12-24**|**Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction**|Stanley Edward et.al.|[2612.40857](https://arxiv.org/abs/2612.40857)|null|
-|**2026-12-24**|**PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction**|Jing Ou et.al.|[2612.40650](https://arxiv.org/abs/2612.40650)|null|
-|**2026-12-24**|**Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits**|Yuya Nishio et.al.|[2612.40218](https://arxiv.org/abs/2612.40218)|null|
-|**2026-12-23**|**Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data**|Xianghuan He et.al.|[2612.40047](https://arxiv.org/abs/2612.40047)|null|
+|2026-12-24|One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction|Yiran Guan et.al.|[2612.41456](https://arxiv.org/abs/2612.41456)|null|
+|2026-12-24|GeoMo: Geometry Is Enough for Camera-Motion Recognition|Zeteng Lin et.al.|[2612.41154](https://arxiv.org/abs/2612.41154)|null|
+|2026-12-24|FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction|Jiacheng Zuo et.al.|[2612.41130](https://arxiv.org/abs/2612.41130)|null|
+|2026-12-24|AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping|Lipu Zhou et.al.|[2612.41073](https://arxiv.org/abs/2612.41073)|null|
+|2026-12-24|SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos|Xunzhi Zheng et.al.|[2612.40950](https://arxiv.org/abs/2612.40950)|null|
+|2026-12-24|Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery|Wanyun Li et.al.|[2612.40864](https://arxiv.org/abs/2612.40864)|null|
+|2026-12-24|Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction|Stanley Edward et.al.|[2612.40857](https://arxiv.org/abs/2612.40857)|null|
+|2026-12-24|PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction|Jing Ou et.al.|[2612.40650](https://arxiv.org/abs/2612.40650)|null|
+|2026-12-24|Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits|Yuya Nishio et.al.|[2612.40218](https://arxiv.org/abs/2612.40218)|null|
+|2026-12-23|Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data|Xianghuan He et.al.|[2612.40047](https://arxiv.org/abs/2612.40047)|null|
 |2026-12-18|Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium|Takayuki Kubo et.al.|[2612.30325](https://arxiv.org/abs/2612.30325)|null|
 |2026-12-18|DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction|Jia Zhou et.al.|[2612.30103](https://arxiv.org/abs/2612.30103)|null|
 |2026-12-18|C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind|Tuan Duc Ngo et.al.|[2612.29812](https://arxiv.org/abs/2612.29812)|null|
@@ -505,7 +505,7 @@
 |2025-11-25|From Observations to Simulations: A Neural-Network Approach to Intracluster Medium Kinematics|E. Gatuzz et.al.|[2511.20755](http://arxiv.org/abs/2511.20755)|null|
 |2025-11-25|Diverse Video Generation with Determinantal Point Process-Guided Policy Optimization|Tahira Kazimi et.al.|[2511.20647](http://arxiv.org/abs/2511.20647)|null|
 |2025-11-25|Dance Style Classification using Laban-Inspired and Frequency-Domain Motion Features|Ben Hamscher et.al.|[2511.20469](http://arxiv.org/abs/2511.20469)|[link](https://github.com/benhamscher/dance-style-classification)|
-|2025-11-25|AMB3R: Accurate Feed-forward Metric-scale 3D Reconstruction with Backend|Hengyi Wang et.al.|[2511.20343](http://arxiv.org/abs/2511.20343)|null|
+|2025-11-25|AMB3R: Accurate Feed-forward Metric-scale 3D Reconstruction with Backend|Hengyi Wang et.al.|[2511.20343](http://arxiv.org/abs/2511.20343)|**[link](https://github.com/HengyiWang/amb3r)**|
 |2025-11-25|Stochastic Dynamics of Skyrmions on a Racetrack: Impact of Equilibrium and Nonequilibrium Noise|Anton V. Hlushchenko et.al.|[2511.20287](http://arxiv.org/abs/2511.20287)|null|
 |2025-11-24|Dynamic Multi-Species Bird Soundscape Generation with Acoustic Patterning and 3D Spatialization|Ellie L. Zhang et.al.|[2511.19275](http://arxiv.org/abs/2511.19275)|null|
 |2025-11-24|A Deep-Learning-Based Framework for Focal Mechanism Determination and Its Application to the 2022 Luding Earthquake Sequence|Ziye Yu et.al.|[2511.19185](http://arxiv.org/abs/2511.19185)|null|

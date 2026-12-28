@@ -1,19 +1,19 @@
 # Image Matching
 
-> Updated on 2026.12.26
+> Updated on 2026.12.28
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|
-|**2026-12-21**|**One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training**|Syed Mohammed Danish et.al.|[2612.35491](https://arxiv.org/abs/2612.35491)|null|
-|**2026-12-21**|**Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?**|Mousa Shaya et.al.|[2612.35309](https://arxiv.org/abs/2612.35309)|null|
-|**2026-12-21**|**Conformal Prediction Sets for Permutations as Bipartite Matching Graphs**|Ran Eisenberg et.al.|[2612.34712](https://arxiv.org/abs/2612.34712)|null|
-|**2026-12-21**|**A foundation model for label-efficient analysis of ocular surface images**|Meilu Zhu et.al.|[2612.33899](https://arxiv.org/abs/2612.33899)|null|
-|**2026-12-18**|**SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding**|Arda Eren Dogru et.al.|[2612.30745](https://arxiv.org/abs/2612.30745)|null|
-|**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
-|**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](https://arxiv.org/abs/2612.18375)|null|
-|**2026-12-09**|**Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves**|Jaivardhan Biyani et.al.|[2612.14912](https://arxiv.org/abs/2612.14912)|null|
-|**2026-12-09**|**A Spatially Composable Visual Magnitude Direction Enables Causal Control of Quantity Decisions in Vision-Language Models**|Libo Long et.al.|[2612.14485](https://arxiv.org/abs/2612.14485)|null|
+|2026-12-22|Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|
+|2026-12-21|One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training|Syed Mohammed Danish et.al.|[2612.35491](https://arxiv.org/abs/2612.35491)|null|
+|2026-12-21|Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?|Mousa Shaya et.al.|[2612.35309](https://arxiv.org/abs/2612.35309)|null|
+|2026-12-21|Conformal Prediction Sets for Permutations as Bipartite Matching Graphs|Ran Eisenberg et.al.|[2612.34712](https://arxiv.org/abs/2612.34712)|null|
+|2026-12-21|A foundation model for label-efficient analysis of ocular surface images|Meilu Zhu et.al.|[2612.33899](https://arxiv.org/abs/2612.33899)|null|
+|2026-12-18|SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding|Arda Eren Dogru et.al.|[2612.30745](https://arxiv.org/abs/2612.30745)|null|
+|2026-12-16|Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
+|2026-12-11|Edge-based Pose Optimization for 3D Foundation Models Revisited|Mattia D'Urso et.al.|[2612.18375](https://arxiv.org/abs/2612.18375)|null|
+|2026-12-09|Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves|Jaivardhan Biyani et.al.|[2612.14912](https://arxiv.org/abs/2612.14912)|null|
+|2026-12-09|A Spatially Composable Visual Magnitude Direction Enables Causal Control of Quantity Decisions in Vision-Language Models|Libo Long et.al.|[2612.14485](https://arxiv.org/abs/2612.14485)|null|
 |2026-12-09|SEAL: A Single-Event Architecture for In-Sensor Visual Localization|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|null|
 |2026-12-09|Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions|Aaron Olender et.al.|[2612.13496](https://arxiv.org/abs/2612.13496)|null|
 |2026-12-08|CLORB: Augmenting ORB with Self-Generated Global Context|Masaki Satoh et.al.|[2612.12536](https://arxiv.org/abs/2612.12536)|null|
