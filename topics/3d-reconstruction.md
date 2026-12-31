@@ -1,9 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](https://arxiv.org/abs/2612.48892)|null|
+|**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844](https://arxiv.org/abs/2612.48844)|null|
+|**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](https://arxiv.org/abs/2612.48734)|null|
+|**2026-12-30**|**MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**|Woojin Hyun et.al.|[2612.48579](https://arxiv.org/abs/2612.48579)|null|
+|**2026-12-30**|**ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction**|Yingbo Xiao et.al.|[2612.48539](https://arxiv.org/abs/2612.48539)|null|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477](https://arxiv.org/abs/2612.48477)|null|
+|**2026-12-30**|**Roadside-Aided Drift Correction for Streaming Visual Reconstruction**|Feng Huang et.al.|[2612.48154](https://arxiv.org/abs/2612.48154)|null|
+|**2026-12-30**|**PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos**|Jiahe Zhu et.al.|[2612.48124](https://arxiv.org/abs/2612.48124)|null|
+|**2026-12-30**|**Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure**|Daerhan Jianati et.al.|[2612.48091](https://arxiv.org/abs/2612.48091)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](https://arxiv.org/abs/2612.47553)|null|
 |2026-12-24|One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction|Yiran Guan et.al.|[2612.41456](https://arxiv.org/abs/2612.41456)|null|
 |2026-12-24|GeoMo: Geometry Is Enough for Camera-Motion Recognition|Zeteng Lin et.al.|[2612.41154](https://arxiv.org/abs/2612.41154)|null|
 |2026-12-24|FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction|Jiacheng Zuo et.al.|[2612.41130](https://arxiv.org/abs/2612.41130)|null|

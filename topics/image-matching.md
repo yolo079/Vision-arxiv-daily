@@ -1,16 +1,19 @@
 # Image Matching
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-22|Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|
-|2026-12-21|One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training|Syed Mohammed Danish et.al.|[2612.35491](https://arxiv.org/abs/2612.35491)|null|
-|2026-12-21|Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?|Mousa Shaya et.al.|[2612.35309](https://arxiv.org/abs/2612.35309)|null|
-|2026-12-21|Conformal Prediction Sets for Permutations as Bipartite Matching Graphs|Ran Eisenberg et.al.|[2612.34712](https://arxiv.org/abs/2612.34712)|null|
-|2026-12-21|A foundation model for label-efficient analysis of ocular surface images|Meilu Zhu et.al.|[2612.33899](https://arxiv.org/abs/2612.33899)|null|
-|2026-12-18|SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding|Arda Eren Dogru et.al.|[2612.30745](https://arxiv.org/abs/2612.30745)|null|
-|2026-12-16|Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
+|**2026-12-30**|**S $^2$ VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060](https://arxiv.org/abs/2612.48060)|null|
+|**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575](https://arxiv.org/abs/2612.44575)|null|
+|**2026-12-27**|**3DPoV: Improving 3D understanding via Patch Ordering on Videos**|Ioana Simion et.al.|[2612.43730](https://arxiv.org/abs/2612.43730)|null|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|
+|**2026-12-21**|**One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training**|Syed Mohammed Danish et.al.|[2612.35491](https://arxiv.org/abs/2612.35491)|null|
+|**2026-12-21**|**Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?**|Mousa Shaya et.al.|[2612.35309](https://arxiv.org/abs/2612.35309)|null|
+|**2026-12-21**|**Conformal Prediction Sets for Permutations as Bipartite Matching Graphs**|Ran Eisenberg et.al.|[2612.34712](https://arxiv.org/abs/2612.34712)|null|
+|**2026-12-21**|**A foundation model for label-efficient analysis of ocular surface images**|Meilu Zhu et.al.|[2612.33899](https://arxiv.org/abs/2612.33899)|null|
+|**2026-12-18**|**SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding**|Arda Eren Dogru et.al.|[2612.30745](https://arxiv.org/abs/2612.30745)|null|
+|**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
 |2026-12-11|Edge-based Pose Optimization for 3D Foundation Models Revisited|Mattia D'Urso et.al.|[2612.18375](https://arxiv.org/abs/2612.18375)|null|
 |2026-12-09|Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves|Jaivardhan Biyani et.al.|[2612.14912](https://arxiv.org/abs/2612.14912)|null|
 |2026-12-09|A Spatially Composable Visual Magnitude Direction Enables Causal Control of Quantity Decisions in Vision-Language Models|Libo Long et.al.|[2612.14485](https://arxiv.org/abs/2612.14485)|null|

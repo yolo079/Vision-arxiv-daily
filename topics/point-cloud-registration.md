@@ -1,17 +1,19 @@
 # Point Cloud Registration
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-23|Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation|Jinhao Wang et.al.|[2612.38864](https://arxiv.org/abs/2612.38864)|null|
-|2026-12-23|4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences|Lorenzo Pettinari et.al.|[2612.38684](https://arxiv.org/abs/2612.38684)|null|
-|2026-12-22|R $^2$ : Geometric Regressors Are Effective Point Cloud Registration Learners|Hao Deng et.al.|[2612.37025](https://arxiv.org/abs/2612.37025)|null|
-|2026-12-19|Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References|Jiahe Cui et.al.|[2612.32457](https://arxiv.org/abs/2612.32457)|null|
-|2026-12-16|Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration|Aleix Francia Albert et.al.|[2612.27150](https://arxiv.org/abs/2612.27150)|null|
-|2026-12-16|Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
-|2026-12-14|Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration|Qinghe Liu et.al.|[2612.21749](https://arxiv.org/abs/2612.21749)|null|
-|2026-12-09| $π^2$ : A Simple Framework for 2D-to-3D Registration|Hao Deng et.al.|[2612.14862](https://arxiv.org/abs/2612.14862)|null|
+|**2026-12-27**|**GeoBridge: Geo-Registration between Ground and Aerial Images via Generative View Bridging**|Luo Wang et.al.|[2612.43419](https://arxiv.org/abs/2612.43419)|null|
+|**2026-12-26**|**X2V: Deformable 2D/3D Registration from Intraoperative X-ray to Volume via Motion Manifold Learning**|Siddharth Mangipudi et.al.|[2612.42824](https://arxiv.org/abs/2612.42824)|null|
+|**2026-12-23**|**Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation**|Jinhao Wang et.al.|[2612.38864](https://arxiv.org/abs/2612.38864)|null|
+|**2026-12-23**|**4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences**|Lorenzo Pettinari et.al.|[2612.38684](https://arxiv.org/abs/2612.38684)|null|
+|**2026-12-22**|**R $^2$ : Geometric Regressors Are Effective Point Cloud Registration Learners**|Hao Deng et.al.|[2612.37025](https://arxiv.org/abs/2612.37025)|null|
+|**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457](https://arxiv.org/abs/2612.32457)|null|
+|**2026-12-16**|**Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration**|Aleix Francia Albert et.al.|[2612.27150](https://arxiv.org/abs/2612.27150)|null|
+|**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](https://arxiv.org/abs/2612.26093)|null|
+|**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749](https://arxiv.org/abs/2612.21749)|null|
+|**2026-12-09**|**$π^2$ : A Simple Framework for 2D-to-3D Registration**|Hao Deng et.al.|[2612.14862](https://arxiv.org/abs/2612.14862)|null|
 |2026-12-09|Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling|Roy Amoyal et.al.|[2612.14494](https://arxiv.org/abs/2612.14494)|null|
 |2026-12-13|PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations|Guohao Peng et.al.|[2612.11085](https://arxiv.org/abs/2612.11085)|null|
 |2026-12-02|Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios|Zhichao Gou et.al.|[2612.03804](https://arxiv.org/abs/2612.03804)|null|

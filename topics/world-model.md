@@ -1,9 +1,19 @@
 # World Model
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815](https://arxiv.org/abs/2612.48815)|null|
+|**2026-12-30**|**Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling**|Weiliang Huang et.al.|[2612.48805](https://arxiv.org/abs/2612.48805)|null|
+|**2026-12-30**|**COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy**|Stefano Ferraro et.al.|[2612.48739](https://arxiv.org/abs/2612.48739)|null|
+|**2026-12-30**|**Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling**|Junhao Wu et.al.|[2612.48626](https://arxiv.org/abs/2612.48626)|null|
+|**2026-12-30**|**Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes**|Sida He et.al.|[2612.48625](https://arxiv.org/abs/2612.48625)|null|
+|**2026-12-30**|**Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed**|Shubh Garg et.al.|[2612.48619](https://arxiv.org/abs/2612.48619)|null|
+|**2026-12-30**|**S $^2$ -JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models**|Zeqiang Zhang et.al.|[2612.48468](https://arxiv.org/abs/2612.48468)|null|
+|**2026-12-30**|**Successor Targets for Representation Alignment in Decoder-Free World Models**|Zeqiang Zhang et.al.|[2612.48464](https://arxiv.org/abs/2612.48464)|null|
+|**2026-12-30**|**Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video**|Shiyue Zhang et.al.|[2612.48414](https://arxiv.org/abs/2612.48414)|null|
+|**2026-12-30**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252](https://arxiv.org/abs/2612.48252)|null|
 |2026-12-24|WorldShop: Training-Free Scene Editing for Interactive World Models|Kiymet Akdemir et.al.|[2612.41455](https://arxiv.org/abs/2612.41455)|null|
 |2026-12-24|Motion World Models for Robot Control|Xiang Li et.al.|[2612.41448](https://arxiv.org/abs/2612.41448)|null|
 |2026-12-24|Strongly Language-Centric Causal World Models|Shengqu Cai et.al.|[2612.41447](https://arxiv.org/abs/2612.41447)|null|

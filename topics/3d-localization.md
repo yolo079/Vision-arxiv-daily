@@ -1,16 +1,19 @@
 # 3D Localization
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-21|SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints|Yanlai Yan et.al.|[2612.33859](https://arxiv.org/abs/2612.33859)|null|
-|2026-12-18|HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems|Ziyue Wang et.al.|[2612.29948](https://arxiv.org/abs/2612.29948)|null|
-|2026-12-15|FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications|Cedric Le Gentil et.al.|[2612.24759](https://arxiv.org/abs/2612.24759)|null|
-|2026-12-14|Decoupling Question Selection from Coordinate Decoding in Language-Based 3D Localization|Shuhan Dong et.al.|[2612.21687](https://arxiv.org/abs/2612.21687)|null|
-|2026-12-12|M2Gaze: Multi-Occupant 3D Gaze Target Estimation Across Cabin and Road Views|Zixin Ma et.al.|[2612.20092](https://arxiv.org/abs/2612.20092)|null|
-|2026-12-07|e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents|Bohua Zhang et.al.|[2612.10501](https://arxiv.org/abs/2612.10501)|null|
-|2026-12-03|Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching|Haoze Chang et.al.|[2612.05240](https://arxiv.org/abs/2612.05240)|null|
+|**2026-12-29**|**Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation**|Peiran Wu et.al.|[2612.46308](https://arxiv.org/abs/2612.46308)|null|
+|**2026-12-27**|**GeoBridge: Geo-Registration between Ground and Aerial Images via Generative View Bridging**|Luo Wang et.al.|[2612.43419](https://arxiv.org/abs/2612.43419)|null|
+|**2026-12-25**|**DuoLoc: Fusing Multi-Planar Bird's-Eye and Range Views for Real-Time LiDAR Localization**|Ayaan Choudhury et.al.|[2612.42100](https://arxiv.org/abs/2612.42100)|null|
+|**2026-12-21**|**SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints**|Yanlai Yan et.al.|[2612.33859](https://arxiv.org/abs/2612.33859)|null|
+|**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948](https://arxiv.org/abs/2612.29948)|null|
+|**2026-12-15**|**FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications**|Cedric Le Gentil et.al.|[2612.24759](https://arxiv.org/abs/2612.24759)|null|
+|**2026-12-14**|**Decoupling Question Selection from Coordinate Decoding in Language-Based 3D Localization**|Shuhan Dong et.al.|[2612.21687](https://arxiv.org/abs/2612.21687)|null|
+|**2026-12-12**|**M2Gaze: Multi-Occupant 3D Gaze Target Estimation Across Cabin and Road Views**|Zixin Ma et.al.|[2612.20092](https://arxiv.org/abs/2612.20092)|null|
+|**2026-12-07**|**e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents**|Bohua Zhang et.al.|[2612.10501](https://arxiv.org/abs/2612.10501)|null|
+|**2026-12-03**|**Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching**|Haoze Chang et.al.|[2612.05240](https://arxiv.org/abs/2612.05240)|null|
 |2026-12-02|DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders|Krishna Sri Ipsit Mantri et.al.|[2612.03913](https://arxiv.org/abs/2612.03913)|null|
 |2026-11-30|LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization|Xiaoji Niu et.al.|[2611.41363](https://arxiv.org/abs/2611.41363)|null|
 |2026-12-01|RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?|Junhao Wu et.al.|[2611.41314](https://arxiv.org/abs/2611.41314)|null|

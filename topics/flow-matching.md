@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests**|Bo-Kai Liao et.al.|[2612.48847](https://arxiv.org/abs/2612.48847)|null|
+|**2026-12-30**|**FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**|Zeeshan Khan et.al.|[2612.48368](https://arxiv.org/abs/2612.48368)|null|
+|**2026-12-30**|**Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery**|Wentao Li et.al.|[2612.48191](https://arxiv.org/abs/2612.48191)|null|
+|**2026-12-30**|**Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching**|Genpei Zhang et.al.|[2612.48177](https://arxiv.org/abs/2612.48177)|null|
+|**2026-12-30**|**Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling**|Rachid El Montassir et.al.|[2612.48169](https://arxiv.org/abs/2612.48169)|null|
+|**2026-12-30**|**DRK-Flow: Physics-Guided Online Multimodal Motion Planning for Rod-Driven Bioprinting Continuum Robots**|Xinyu Li et.al.|[2612.47823](https://arxiv.org/abs/2612.47823)|null|
+|**2026-12-30**|**MotionFuse: Multi-Stream Motion Fusion for Motion Generation**|E-Ro Nguyen et.al.|[2612.47675](https://arxiv.org/abs/2612.47675)|null|
+|**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Jingsheng Shi et.al.|[2612.47654](https://arxiv.org/abs/2612.47654)|null|
+|**2026-12-30**|**Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching**|Matthew H. Taylor et.al.|[2612.47505](https://arxiv.org/abs/2612.47505)|null|
+|**2026-12-29**|**Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching**|Khoi Tran et.al.|[2612.47173](https://arxiv.org/abs/2612.47173)|null|
 |2026-12-24|WAM Beats VLA on Most Tasks in a Controlled Comparison|Ying Wu et.al.|[2612.41454](https://arxiv.org/abs/2612.41454)|null|
 |2026-12-24|RGBX-SR: RGB-Guided Intrinsic Super-Resolution|George Z. Wei et.al.|[2612.41449](https://arxiv.org/abs/2612.41449)|null|
 |2026-12-24|Strongly Language-Centric Causal World Models|Shengqu Cai et.al.|[2612.41447](https://arxiv.org/abs/2612.41447)|null|

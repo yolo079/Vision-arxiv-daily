@@ -1,14 +1,19 @@
 # Visual Localization
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-23|GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction|Jaehun Kim et.al.|[2612.38240](https://arxiv.org/abs/2612.38240)|null|
-|2026-12-23|Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization|Zizhuo Li et.al.|[2612.37525](https://arxiv.org/abs/2612.37525)|[link](https://github.com/ZizhuoLi/ReCoLoc)|
-|2026-12-22|R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization|Yibin Ye et.al.|[2612.36846](https://arxiv.org/abs/2612.36846)|null|
-|2026-12-20|UniCross: Unified Understanding and Generation across Satellite and Street Views|Zhexiao Xiong et.al.|[2612.33724](https://arxiv.org/abs/2612.33724)|null|
-|2026-12-20|MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement|Wanhao Liu et.al.|[2612.32751](https://arxiv.org/abs/2612.32751)|null|
+|**2026-12-30**|**S $^2$ VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060](https://arxiv.org/abs/2612.48060)|null|
+|**2026-12-30**|**From Events to Places: Learning to Localize with Events in RGB Maps**|Xingyu Shao et.al.|[2612.47977](https://arxiv.org/abs/2612.47977)|null|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997](https://arxiv.org/abs/2612.44997)|null|
+|**2026-12-27**|**Rule-Faithful Schema Filling for Subject-Aware Distractor Localization**|Cao-Tri Nguyen et.al.|[2612.43666](https://arxiv.org/abs/2612.43666)|null|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](https://arxiv.org/abs/2612.42257)|null|
+|**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240](https://arxiv.org/abs/2612.38240)|null|
+|**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](https://arxiv.org/abs/2612.37525)|null|
+|**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846](https://arxiv.org/abs/2612.36846)|null|
+|**2026-12-20**|**UniCross: Unified Understanding and Generation across Satellite and Street Views**|Zhexiao Xiong et.al.|[2612.33724](https://arxiv.org/abs/2612.33724)|null|
+|**2026-12-20**|**MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement**|Wanhao Liu et.al.|[2612.32751](https://arxiv.org/abs/2612.32751)|null|
 |2026-12-17|CrossViewReasoner: Spatial Reasoning for Active Perception|Zhongyao Tuo et.al.|[2612.28172](https://arxiv.org/abs/2612.28172)|[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)|
 |2026-12-17|Privacy-Preserving Token Adaptation for Geometric Foundation Models|Yunpeng Zhou et.al.|[2612.28099](https://arxiv.org/abs/2612.28099)|null|
 |2026-12-16|Conformal Prediction for Reliable Visual Place Recognition|Amanuel S. Gebreyesus et.al.|[2612.26890](https://arxiv.org/abs/2612.26890)|null|

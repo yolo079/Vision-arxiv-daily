@@ -1,9 +1,19 @@
 # Novel View Synthesis
 
-> Updated on 2026.12.28
+> Updated on 2026.12.31
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](https://arxiv.org/abs/2612.48734)|null|
+|**2026-12-30**|**Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting**|Yang Chen et.al.|[2612.48688](https://arxiv.org/abs/2612.48688)|null|
+|**2026-12-30**|**Raster-Free View Synthesis with Point-Anchored Geometric Embeddings**|Daeyeon Kim et.al.|[2612.47825](https://arxiv.org/abs/2612.47825)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](https://arxiv.org/abs/2612.47553)|null|
+|**2026-12-29**|**View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness**|Srinjay Sarkar et.al.|[2612.47273](https://arxiv.org/abs/2612.47273)|null|
+|**2026-12-29**|**Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention**|Heyun Zhang et.al.|[2612.46967](https://arxiv.org/abs/2612.46967)|**[link](https://github.com/zhy-tdt/Mackey-SE3-RoPE)**|
+|**2026-12-29**|**FlashLVSM: A Constant-Time View-Synthesis Transformer**|Younggeun Lee et.al.|[2612.46632](https://arxiv.org/abs/2612.46632)|null|
+|**2026-12-28**|**SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting**|Junyi Zhang et.al.|[2612.44729](https://arxiv.org/abs/2612.44729)|null|
+|**2026-12-28**|**HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images**|Xin Zhang et.al.|[2612.44226](https://arxiv.org/abs/2612.44226)|null|
+|**2026-12-28**|**LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis**|Liang Chen et.al.|[2612.44141](https://arxiv.org/abs/2612.44141)|null|
 |2026-12-24|Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction|Stanley Edward et.al.|[2612.40857](https://arxiv.org/abs/2612.40857)|null|
 |2026-12-23|WorldVerse: Any Views To Compose, One World To Traverse|Yuxue Yang et.al.|[2612.39578](https://arxiv.org/abs/2612.39578)|null|
 |2026-12-23|GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving|Rui Yang et.al.|[2612.38685](https://arxiv.org/abs/2612.38685)|null|
