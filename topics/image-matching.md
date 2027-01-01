@@ -1,10 +1,12 @@
 # Image Matching
 
-> Updated on 2026.12.31
+> Updated on 2027.01.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-30**|**S $^2$ VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060](https://arxiv.org/abs/2612.48060)|null|
+|**2026-12-31**|**Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation**|Heming Chang et.al.|[2612.49667](https://arxiv.org/abs/2612.49667)|null|
+|**2026-12-30**|**MatDuet: Agentic Procedural Material Extraction from Generative Video Models**|Chong Zeng et.al.|[2612.49288](https://arxiv.org/abs/2612.49288)|**[link](https://github.com/iamNCJ/MatDuet)**|
+|**2026-12-30**|**S $^2$ VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060](https://arxiv.org/abs/2612.48060)|**[link](https://github.com/LyLyTM/s2vpr-lab)**|
 |**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575](https://arxiv.org/abs/2612.44575)|null|
 |**2026-12-27**|**3DPoV: Improving 3D understanding via Patch Ordering on Videos**|Ioana Simion et.al.|[2612.43730](https://arxiv.org/abs/2612.43730)|null|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](https://arxiv.org/abs/2612.36778)|null|

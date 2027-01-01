@@ -1,9 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.12.31
+> Updated on 2027.01.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Revisiting spherical SIFT**|Kei Ishikawa et.al.|[2612.50864](https://arxiv.org/abs/2612.50864)|null|
+|**2026-12-31**|**Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching**|Leyang Wang et.al.|[2612.50547](https://arxiv.org/abs/2612.50547)|null|
+|**2026-12-31**|**A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit**|Vishvendra S. Poonia et.al.|[2612.50374](https://arxiv.org/abs/2612.50374)|null|
+|**2026-12-31**|**TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion**|Jinjian Zhao et.al.|[2612.50274](https://arxiv.org/abs/2612.50274)|null|
+|**2026-12-31**|**When Perspective Becomes Control: Verifying Role-Conditioned Image Generation**|Hyunsuk Chung et.al.|[2612.50114](https://arxiv.org/abs/2612.50114)|null|
+|**2026-12-31**|**STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis**|Wenhao Chen et.al.|[2612.50024](https://arxiv.org/abs/2612.50024)|null|
+|**2026-12-31**|**ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction**|Xiaohan Lu et.al.|[2612.49943](https://arxiv.org/abs/2612.49943)|null|
+|**2026-12-31**|**Enabling Photon Minibeam Radiation Therapy on a Modern Clinical Linear Accelerator: Technical Development and Dosimetric Characterization**|Xingyu Lu et.al.|[2612.49680](https://arxiv.org/abs/2612.49680)|null|
+|**2026-12-31**|**Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping**|Junlin Dai et.al.|[2612.49609](https://arxiv.org/abs/2612.49609)|null|
+|**2026-12-30**|**Monotone Camera Response Calibration for HDR 3D Reconstruction**|Kaixuan Zhang et.al.|[2612.49401](https://arxiv.org/abs/2612.49401)|null|
 |**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](https://arxiv.org/abs/2612.48892)|null|
 |**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844](https://arxiv.org/abs/2612.48844)|null|
 |**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](https://arxiv.org/abs/2612.48734)|null|

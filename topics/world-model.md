@@ -1,9 +1,19 @@
 # World Model
 
-> Updated on 2026.12.31
+> Updated on 2027.01.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Jiahua Dong et.al.|[2612.51197](https://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models**|Ciem Cornelissen et.al.|[2612.51122](https://arxiv.org/abs/2612.51122)|null|
+|**2026-12-31**|**Modeling Longitudinal Patient States with an EHR World Model**|Zikun Wan et.al.|[2612.51114](https://arxiv.org/abs/2612.51114)|null|
+|**2026-12-31**|**Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms**|Lunjun Zhang et.al.|[2612.51061](https://arxiv.org/abs/2612.51061)|null|
+|**2026-12-31**|**When Does Prediction Help Planning? A Survey of World Models for Language Agents**|Tusher Bhomik et.al.|[2612.51004](https://arxiv.org/abs/2612.51004)|null|
+|**2026-12-31**|**Reversed Action Effects in Driving World Models**|Jewel Benny et.al.|[2612.50937](https://arxiv.org/abs/2612.50937)|null|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734](https://arxiv.org/abs/2612.50734)|null|
+|**2026-12-31**|**Ontology World Models**|Jingyuan Wang et.al.|[2612.50332](https://arxiv.org/abs/2612.50332)|null|
+|**2026-12-31**|**ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos**|Yuhan Ai et.al.|[2612.50313](https://arxiv.org/abs/2612.50313)|null|
+|**2026-12-31**|**JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models**|Guangjin Pan et.al.|[2612.50227](https://arxiv.org/abs/2612.50227)|null|
 |**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815](https://arxiv.org/abs/2612.48815)|null|
 |**2026-12-30**|**Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling**|Weiliang Huang et.al.|[2612.48805](https://arxiv.org/abs/2612.48805)|null|
 |**2026-12-30**|**COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy**|Stefano Ferraro et.al.|[2612.48739](https://arxiv.org/abs/2612.48739)|null|

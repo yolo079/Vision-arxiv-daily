@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.12.31
+> Updated on 2027.01.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)**|Zibing Wang et.al.|[2612.51173](https://arxiv.org/abs/2612.51173)|null|
+|**2026-12-31**|**Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection**|Thi Thu Hang Nguyen et.al.|[2612.50930](https://arxiv.org/abs/2612.50930)|null|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734](https://arxiv.org/abs/2612.50734)|null|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu et.al.|[2612.50536](https://arxiv.org/abs/2612.50536)|null|
+|**2026-12-31**|**When Does Flow Matching Identify the Coupling?**|Ruiyi Zhang et.al.|[2612.50449](https://arxiv.org/abs/2612.50449)|null|
+|**2026-12-31**|**Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers**|Wenjie Chen et.al.|[2612.50343](https://arxiv.org/abs/2612.50343)|null|
+|**2026-12-31**|**Generative Energy-Based Models via Attractor Modeling**|William Gao et.al.|[2612.50291](https://arxiv.org/abs/2612.50291)|null|
+|**2026-12-31**|**GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics**|Lingzhi Chen et.al.|[2612.50112](https://arxiv.org/abs/2612.50112)|null|
+|**2026-12-31**|**Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models**|Weiming Song et.al.|[2612.49921](https://arxiv.org/abs/2612.49921)|null|
+|**2026-12-31**|**Fiber-wise Wasserstein Gradient Flow Distillation for One-step Generation with Concept Unlearning**|Junseok Ko et.al.|[2612.49851](https://arxiv.org/abs/2612.49851)|null|
 |**2026-12-30**|**What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests**|Bo-Kai Liao et.al.|[2612.48847](https://arxiv.org/abs/2612.48847)|null|
 |**2026-12-30**|**FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**|Zeeshan Khan et.al.|[2612.48368](https://arxiv.org/abs/2612.48368)|null|
 |**2026-12-30**|**Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery**|Wentao Li et.al.|[2612.48191](https://arxiv.org/abs/2612.48191)|null|
